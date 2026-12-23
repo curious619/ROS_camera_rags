@@ -1,0 +1,39 @@
+[ 50%] Built target yolo_node
+[ 75%] [32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library librag_perception_component.so[0m
+Built target rag_perception_component
+-- Install configuration: ""
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so
+-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so" to ""
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/depth_utils.hpp
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/yolo_ov.hpp
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config/perception.yaml
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/metadata.yaml
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.xml
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.bin
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/metadata.yaml
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.bin
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.xml
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/package_run_dependencies/rag_perception
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/parent_prefix_path/rag_perception
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.bash
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.zsh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/packages/rag_perception
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/rclcpp_components/rag_perception
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig.cmake
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig-version.cmake
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.xml

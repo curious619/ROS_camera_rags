@@ -1,0 +1,58 @@
+In file included from [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/src/mapper_component.cpp:22[m[K:
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::match_radius_m[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:36:26:[m[K [01;36m[Knote: [m[Kdefined here
+   36 |     double match_radius_m[01;36m[K{0.30};[m[K
+      |                          [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::min_hits[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:37:22:[m[K [01;36m[Knote: [m[Kdefined here
+   37 |     uint32_t min_hits[01;36m[K{2};[m[K
+      |                      [01;36m[K^~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::forget_s[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:38:20:[m[K [01;36m[Knote: [m[Kdefined here
+   38 |     double forget_s[01;36m[K{30.0};[m[K
+      |                    [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_xy0[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:39:21:[m[K [01;36m[Knote: [m[Kdefined here
+   39 |     double sigma_xy0[01;36m[K{0.02};[m[K
+      |                     [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_xy_per_m[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:40:26:[m[K [01;36m[Knote: [m[Kdefined here
+   40 |     double sigma_xy_per_m[01;36m[K{0.04};[m[K
+      |                          [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_z0[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:41:20:[m[K [01;36m[Knote: [m[Kdefined here
+   41 |     double sigma_z0[01;36m[K{0.02};[m[K
+      |                    [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_z_per_m[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:42:25:[m[K [01;36m[Knote: [m[Kdefined here
+   42 |     double sigma_z_per_m[01;36m[K{0.05};[m[K
+      |                         [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::min_var[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:43:19:[m[K [01;36m[Knote: [m[Kdefined here
+   43 |     double min_var[01;36m[K{1e-4};[m[K
+      |                   [01;36m[K^~~~~~~[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::max_entries[m[K’ required before the end of its enclosing class
+   47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:44:23:[m[K [01;36m[Knote: [m[Kdefined here
+   44 |     size_t max_entries[01;36m[K{100};[m[K
+      |                       [01;36m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/target_mapper_component.dir/build.make:76: CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o] エラー 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/target_mapper_component.dir/all] エラー 2
+gmake: *** [Makefile:146: all] エラー 2

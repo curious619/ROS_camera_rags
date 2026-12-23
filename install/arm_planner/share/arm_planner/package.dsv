@@ -1,0 +1,4 @@
+source;share/arm_planner/hook/pythonpath.dsv
+source;share/arm_planner/hook/pythonpath.sh
+source;share/arm_planner/hook/ament_prefix_path.dsv
+source;share/arm_planner/hook/ament_prefix_path.sh

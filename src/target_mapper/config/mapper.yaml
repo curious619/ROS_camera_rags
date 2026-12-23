@@ -1,0 +1,19 @@
+target_mapper:
+  ros__parameters:
+    odom_frame: "odom"
+    base_frame: "base_link"
+    detection_topic: "/perception/detections"
+    targets_topic: "/mapper/targets"
+    mark_picked_topic: "/mapper/mark_picked"
+    rag_radius_m: 0.025
+    floor_z_m: 0.0
+    max_floor_err_m: 0.25
+    max_range_m: 4.0
+    use_ray_plane_fallback: true
+    tf_latest_fallback: true
+    publish_hz: 50.0
+    match_radius_m: 0.30
+    min_hits: 2
+    forget_s: 30.0
+    sigma_xy0: 0.02
+    sigma_xy_per_m: 0.04

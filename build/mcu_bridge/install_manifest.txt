@@ -1,0 +1,15 @@
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/package_run_dependencies/mcu_bridge
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/parent_prefix_path/mcu_bridge
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/ament_prefix_path.sh
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/ament_prefix_path.dsv
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/path.sh
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/path.dsv
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.bash
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.sh
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.zsh
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.dsv
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/package.dsv
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/packages/mcu_bridge
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/cmake/mcu_bridgeConfig.cmake
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/cmake/mcu_bridgeConfig-version.cmake
+/home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/package.xml

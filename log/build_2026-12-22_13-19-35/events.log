@@ -1,0 +1,224 @@
+[0.000000] (-) TimerEvent: {}
+[0.000871] (-) JobUnselected: {'identifier': 'arm_planner'}
+[0.000998] (-) JobUnselected: {'identifier': 'mcu_bridge'}
+[0.001070] (-) JobUnselected: {'identifier': 'rag_perception'}
+[0.001088] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.001100] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.001114] (target_mapper) JobQueued: {'identifier': 'target_mapper', 'dependencies': OrderedDict({'robot_msgs': '/home/sho/ROS2_camera_NWS/install/robot_msgs'})}
+[0.001134] (target_mapper) JobStarted: {'identifier': 'target_mapper'}
+[0.012220] (target_mapper) JobProgress: {'identifier': 'target_mapper', 'progress': 'cmake'}
+[0.062105] (target_mapper) JobProgress: {'identifier': 'target_mapper', 'progress': 'build'}
+[0.062283] (target_mapper) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--build', '/home/sho/ROS2_camera_NWS/build/target_mapper', '--', '-j8', '-l8'], 'cwd': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS/src/target_mapper', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '3030', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2986,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2986', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/124fe4d0_1cb0_4fd9_b587_d987555a9d83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KJIR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[0.100057] (-) TimerEvent: {}
+[0.200531] (-) TimerEvent: {}
+[0.246357] (target_mapper) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.300691] (-) TimerEvent: {}
+[0.401177] (-) TimerEvent: {}
+[0.501679] (-) TimerEvent: {}
+[0.602156] (-) TimerEvent: {}
+[0.702539] (-) TimerEvent: {}
+[0.803113] (-) TimerEvent: {}
+[0.903621] (-) TimerEvent: {}
+[1.004097] (-) TimerEvent: {}
+[1.104594] (-) TimerEvent: {}
+[1.150184] (target_mapper) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.204802] (-) TimerEvent: {}
+[1.305404] (-) TimerEvent: {}
+[1.405953] (-) TimerEvent: {}
+[1.506567] (-) TimerEvent: {}
+[1.607061] (-) TimerEvent: {}
+[1.691171] (target_mapper) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.707344] (-) TimerEvent: {}
+[1.807992] (-) TimerEvent: {}
+[1.869083] (target_mapper) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.908235] (-) TimerEvent: {}
+[2.008958] (-) TimerEvent: {}
+[2.020462] (target_mapper) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.109268] (-) TimerEvent: {}
+[2.203652] (target_mapper) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.209427] (-) TimerEvent: {}
+[2.309920] (-) TimerEvent: {}
+[2.410623] (-) TimerEvent: {}
+[2.511287] (-) TimerEvent: {}
+[2.611912] (-) TimerEvent: {}
+[2.712600] (-) TimerEvent: {}
+[2.714673] (target_mapper) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.749724] (target_mapper) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.812829] (-) TimerEvent: {}
+[2.913594] (-) TimerEvent: {}
+[3.014400] (-) TimerEvent: {}
+[3.115042] (-) TimerEvent: {}
+[3.215685] (-) TimerEvent: {}
+[3.218927] (target_mapper) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[3.279695] (target_mapper) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[3.315885] (-) TimerEvent: {}
+[3.334615] (target_mapper) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.416126] (-) TimerEvent: {}
+[3.516649] (-) TimerEvent: {}
+[3.617132] (-) TimerEvent: {}
+[3.717603] (-) TimerEvent: {}
+[3.767222] (target_mapper) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.21 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[3.817900] (-) TimerEvent: {}
+[3.918387] (-) TimerEvent: {}
+[3.937838] (target_mapper) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[4.018550] (-) TimerEvent: {}
+[4.024323] (target_mapper) StdoutLine: {'line': b'-- Found std_srvs: 5.3.8 (/opt/ros/jazzy/share/std_srvs/cmake)\n'}
+[4.118762] (-) TimerEvent: {}
+[4.135697] (target_mapper) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[4.215529] (target_mapper) StdoutLine: {'line': b'-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)\n'}
+[4.218850] (-) TimerEvent: {}
+[4.319229] (-) TimerEvent: {}
+[4.419667] (-) TimerEvent: {}
+[4.519990] (-) TimerEvent: {}
+[4.544434] (target_mapper) StdoutLine: {'line': b'-- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[4.586841] (target_mapper) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[4.620347] (-) TimerEvent: {}
+[4.720937] (-) TimerEvent: {}
+[4.821443] (-) TimerEvent: {}
+[4.921929] (-) TimerEvent: {}
+[5.022496] (-) TimerEvent: {}
+[5.078832] (target_mapper) StdoutLine: {'line': b'-- Found robot_msgs: 0.0.1 (/home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake)\n'}
+[5.122666] (-) TimerEvent: {}
+[5.223263] (-) TimerEvent: {}
+[5.323861] (-) TimerEvent: {}
+[5.424495] (-) TimerEvent: {}
+[5.427055] (target_mapper) StdoutLine: {'line': b'-- Configuring done (5.3s)\n'}
+[5.524677] (-) TimerEvent: {}
+[5.526987] (target_mapper) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[5.539009] (target_mapper) StdoutLine: {'line': b'-- Build files have been written to: /home/sho/ROS2_camera_NWS/build/target_mapper\n'}
+[5.572181] (target_mapper) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o\x1b[0m\n'}
+[5.572520] (target_mapper) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/mapper_node.dir/rclcpp_components/node_main_mapper_node.cpp.o\x1b[0m\n'}
+[5.624783] (-) TimerEvent: {}
+[5.725235] (-) TimerEvent: {}
+[5.825539] (-) TimerEvent: {}
+[5.925806] (-) TimerEvent: {}
+[6.026067] (-) TimerEvent: {}
+[6.126331] (-) TimerEvent: {}
+[6.226586] (-) TimerEvent: {}
+[6.326830] (-) TimerEvent: {}
+[6.427174] (-) TimerEvent: {}
+[6.527453] (-) TimerEvent: {}
+[6.627719] (-) TimerEvent: {}
+[6.727978] (-) TimerEvent: {}
+[6.828333] (-) TimerEvent: {}
+[6.928595] (-) TimerEvent: {}
+[7.028879] (-) TimerEvent: {}
+[7.129267] (-) TimerEvent: {}
+[7.229537] (-) TimerEvent: {}
+[7.329801] (-) TimerEvent: {}
+[7.430067] (-) TimerEvent: {}
+[7.530422] (-) TimerEvent: {}
+[7.630689] (-) TimerEvent: {}
+[7.730973] (-) TimerEvent: {}
+[7.831338] (-) TimerEvent: {}
+[7.931610] (-) TimerEvent: {}
+[8.031883] (-) TimerEvent: {}
+[8.132145] (-) TimerEvent: {}
+[8.232457] (-) TimerEvent: {}
+[8.302302] (target_mapper) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable mapper_node\x1b[0m\n'}
+[8.332597] (-) TimerEvent: {}
+[8.432871] (-) TimerEvent: {}
+[8.533216] (-) TimerEvent: {}
+[8.567972] (target_mapper) StdoutLine: {'line': b'[ 75%] Built target mapper_node\n'}
+[8.633335] (-) TimerEvent: {}
+[8.733598] (-) TimerEvent: {}
+[8.833864] (-) TimerEvent: {}
+[8.934215] (-) TimerEvent: {}
+[9.034542] (-) TimerEvent: {}
+[9.050865] (target_mapper) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/src/mapper_component.cpp:22\x1b[m\x1b[K:\n'}
+[9.051189] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::match_radius_m\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.051303] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.051411] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.051499] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:36:26:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.051580] (target_mapper) StderrLine: {'line': b'   36 |     double match_radius_m\x1b[01;36m\x1b[K{0.30};\x1b[m\x1b[K\n'}
+[9.051665] (target_mapper) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.051750] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::min_hits\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.051852] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.051940] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.052042] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:37:22:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.052142] (target_mapper) StderrLine: {'line': b'   37 |     uint32_t min_hits\x1b[01;36m\x1b[K{2};\x1b[m\x1b[K\n'}
+[9.052232] (target_mapper) StderrLine: {'line': b'      |                      \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[9.052332] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::forget_s\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.052425] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.052513] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.052614] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:38:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.052719] (target_mapper) StderrLine: {'line': b'   38 |     double forget_s\x1b[01;36m\x1b[K{30.0};\x1b[m\x1b[K\n'}
+[9.052821] (target_mapper) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.052921] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::sigma_xy0\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.053013] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.053104] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.053193] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:39:21:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.053278] (target_mapper) StderrLine: {'line': b'   39 |     double sigma_xy0\x1b[01;36m\x1b[K{0.02};\x1b[m\x1b[K\n'}
+[9.053376] (target_mapper) StderrLine: {'line': b'      |                     \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.053453] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::sigma_xy_per_m\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.053535] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.053612] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.053691] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:40:26:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.053776] (target_mapper) StderrLine: {'line': b'   40 |     double sigma_xy_per_m\x1b[01;36m\x1b[K{0.04};\x1b[m\x1b[K\n'}
+[9.053935] (target_mapper) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.054043] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::sigma_z0\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.054171] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.054252] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.054343] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:41:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.054442] (target_mapper) StderrLine: {'line': b'   41 |     double sigma_z0\x1b[01;36m\x1b[K{0.02};\x1b[m\x1b[K\n'}
+[9.054520] (target_mapper) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.054600] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::sigma_z_per_m\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.054688] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.054764] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.054846] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:42:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.054926] (target_mapper) StderrLine: {'line': b'   42 |     double sigma_z_per_m\x1b[01;36m\x1b[K{0.05};\x1b[m\x1b[K\n'}
+[9.055004] (target_mapper) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.055082] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::min_var\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.055163] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.055243] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.055334] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:43:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.055420] (target_mapper) StderrLine: {'line': b'   43 |     double min_var\x1b[01;36m\x1b[K{1e-4};\x1b[m\x1b[K\n'}
+[9.055499] (target_mapper) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[9.055572] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdefault member initializer for \xe2\x80\x98\x1b[01m\x1b[Ktarget_mapper::StaticTargetMap::Options::max_entries\x1b[m\x1b[K\xe2\x80\x99 required before the end of its enclosing class\n'}
+[9.055671] (target_mapper) StderrLine: {'line': b'   47 |   explicit StaticTargetMap(const Options & opt = Options(\x1b[01;31m\x1b[K)\x1b[m\x1b[K)\n'}
+[9.055745] (target_mapper) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[9.055820] (target_mapper) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:44:23:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdefined here\n'}
+[9.055895] (target_mapper) StderrLine: {'line': b'   44 |     size_t max_entries\x1b[01;36m\x1b[K{100};\x1b[m\x1b[K\n'}
+[9.055973] (target_mapper) StderrLine: {'line': b'      |                       \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[9.134657] (-) TimerEvent: {}
+[9.234988] (-) TimerEvent: {}
+[9.335374] (-) TimerEvent: {}
+[9.435713] (-) TimerEvent: {}
+[9.536050] (-) TimerEvent: {}
+[9.636424] (-) TimerEvent: {}
+[9.736810] (-) TimerEvent: {}
+[9.837142] (-) TimerEvent: {}
+[9.937493] (-) TimerEvent: {}
+[10.037871] (-) TimerEvent: {}
+[10.138250] (-) TimerEvent: {}
+[10.238584] (-) TimerEvent: {}
+[10.338920] (-) TimerEvent: {}
+[10.439275] (-) TimerEvent: {}
+[10.539652] (-) TimerEvent: {}
+[10.640011] (-) TimerEvent: {}
+[10.740433] (-) TimerEvent: {}
+[10.840769] (-) TimerEvent: {}
+[10.941093] (-) TimerEvent: {}
+[11.041418] (-) TimerEvent: {}
+[11.141760] (-) TimerEvent: {}
+[11.242032] (-) TimerEvent: {}
+[11.342396] (-) TimerEvent: {}
+[11.442662] (-) TimerEvent: {}
+[11.543021] (-) TimerEvent: {}
+[11.643431] (-) TimerEvent: {}
+[11.743728] (-) TimerEvent: {}
+[11.844104] (-) TimerEvent: {}
+[11.944475] (-) TimerEvent: {}
+[12.044789] (-) TimerEvent: {}
+[12.145050] (-) TimerEvent: {}
+[12.245408] (-) TimerEvent: {}
+[12.345675] (-) TimerEvent: {}
+[12.446029] (-) TimerEvent: {}
+[12.546397] (-) TimerEvent: {}
+[12.646663] (-) TimerEvent: {}
+[12.694391] (target_mapper) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/target_mapper_component.dir/build.make:76: CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 1\n'}
+[12.694834] (target_mapper) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/target_mapper_component.dir/all] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 2\n'}
+[12.695108] (target_mapper) StderrLine: {'line': b'gmake: *** [Makefile:146: all] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 2\n'}
+[12.696746] (target_mapper) CommandEnded: {'returncode': 2}
+[12.705730] (target_mapper) JobEnded: {'identifier': 'target_mapper', 'rc': 2}
+[12.716248] (-) EventReactorShutdown: {}

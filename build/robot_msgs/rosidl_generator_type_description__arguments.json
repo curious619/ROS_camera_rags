@@ -1,0 +1,16 @@
+{
+  "package_name": "robot_msgs",
+  "output_dir": "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_generator_type_description/robot_msgs",
+  "idl_tuples": [
+    "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Detection2D.idl",
+    "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Detection2DArray.idl",
+    "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/TargetObject.idl",
+    "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/TargetObjectArray.idl",
+    "/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/ArmCommand.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs"
+  ]
+}

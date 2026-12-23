@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_msgs/msg/TargetObject.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module robot_msgs {
+  module msg {
+    module TargetObject_Constants {
+      const uint8 STATUS_TENTATIVE = 0;
+      const uint8 STATUS_CONFIRMED = 1;
+      const uint8 STATUS_PICKED = 2;
+    };
+    struct TargetObject {
+      uint32 id;
+
+      uint8 status;
+
+      geometry_msgs::msg::Point position;
+
+      float yaw;
+
+      uint32 hits;
+    };
+  };
+};

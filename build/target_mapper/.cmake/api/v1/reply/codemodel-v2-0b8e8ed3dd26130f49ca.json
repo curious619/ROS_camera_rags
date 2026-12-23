@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-428d52476cbdd53ce138.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "target_mapper",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "mapper_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mapper_node-e6472b4e1d54458fb1ea.json",
+					"name" : "mapper_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "target_mapper_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-target_mapper_component-c46cdd8cb20ab87b264e.json",
+					"name" : "target_mapper_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "target_mapper_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-target_mapper_uninstall-4cee86ff13bfe4152a93.json",
+					"name" : "target_mapper_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6ca24c2c5d0c53251532.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sho/ROS2_camera_NWS/build/target_mapper",
+		"source" : "/home/sho/ROS2_camera_NWS/src/target_mapper"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

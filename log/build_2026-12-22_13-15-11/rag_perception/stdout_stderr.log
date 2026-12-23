@@ -1,0 +1,40 @@
+[ 50%] Built target yolo_node
+[ 75%] [32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library librag_perception_component.so[0m
+[100%] Built target rag_perception_component
+-- Install configuration: ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node
+-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node" to ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so
+-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so" to ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/depth_utils.hpp
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/yolo_ov.hpp
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config/perception.yaml
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/metadata.yaml
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.xml
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.bin
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/metadata.yaml
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.bin
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.xml
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/package_run_dependencies/rag_perception
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/parent_prefix_path/rag_perception
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.sh
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.sh
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.bash
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.sh
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.zsh
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/packages/rag_perception
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/rclcpp_components/rag_perception
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig.cmake
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig-version.cmake
+-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.xml

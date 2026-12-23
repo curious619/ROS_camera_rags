@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_msgs/msg/TargetObjectArray.msg
+// generated code does not contain a copyright notice
+
+#include "robot_msgs/msg/TargetObject.idl"
+#include "std_msgs/msg/Header.idl"
+
+module robot_msgs {
+  module msg {
+    struct TargetObjectArray {
+      std_msgs::msg::Header header;
+
+      sequence<robot_msgs::msg::TargetObject> targets;
+    };
+  };
+};

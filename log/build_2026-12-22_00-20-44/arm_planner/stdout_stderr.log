@@ -1,0 +1,29 @@
+running egg_info
+creating ../../build/arm_planner/arm_planner.egg-info
+writing ../../build/arm_planner/arm_planner.egg-info/PKG-INFO
+writing dependency_links to ../../build/arm_planner/arm_planner.egg-info/dependency_links.txt
+writing requirements to ../../build/arm_planner/arm_planner.egg-info/requires.txt
+writing top-level names to ../../build/arm_planner/arm_planner.egg-info/top_level.txt
+writing manifest file '../../build/arm_planner/arm_planner.egg-info/SOURCES.txt'
+reading manifest file '../../build/arm_planner/arm_planner.egg-info/SOURCES.txt'
+writing manifest file '../../build/arm_planner/arm_planner.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sho/ROS2_camera_NWS/build/arm_planner/build/lib/arm_planner
+copying arm_planner/planner_node.py -> /home/sho/ROS2_camera_NWS/build/arm_planner/build/lib/arm_planner
+copying arm_planner/__init__.py -> /home/sho/ROS2_camera_NWS/build/arm_planner/build/lib/arm_planner
+running install
+running install_lib
+creating /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner
+copying /home/sho/ROS2_camera_NWS/build/arm_planner/build/lib/arm_planner/planner_node.py -> /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner
+copying /home/sho/ROS2_camera_NWS/build/arm_planner/build/lib/arm_planner/__init__.py -> /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner
+byte-compiling /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner/planner_node.py to planner_node.cpython-312.pyc
+byte-compiling /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/sho/ROS2_camera_NWS/install/arm_planner/share/ament_index/resource_index/packages
+copying resource/arm_planner -> /home/sho/ROS2_camera_NWS/install/arm_planner/share/ament_index/resource_index/packages
+copying package.xml -> /home/sho/ROS2_camera_NWS/install/arm_planner/share/arm_planner
+running install_egg_info
+Copying ../../build/arm_planner/arm_planner.egg-info to /home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages/arm_planner-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/sho/ROS2_camera_NWS/build/arm_planner/install.log'

@@ -1,0 +1,45 @@
+[0.321s] Invoking command in '/home/sho/ROS2_camera_NWS/build/robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake /home/sho/ROS2_camera_NWS/src/robot_bringup -DCMAKE_INSTALL_PREFIX=/home/sho/ROS2_camera_NWS/install/robot_bringup
+[2.448s] -- The C compiler identification is GNU 13.3.0
+[3.829s] -- The CXX compiler identification is GNU 13.3.0
+[3.961s] -- Detecting C compiler ABI info
+[4.267s] -- Detecting C compiler ABI info - done
+[4.280s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.280s] -- Detecting C compile features
+[4.281s] -- Detecting C compile features - done
+[4.288s] -- Detecting CXX compiler ABI info
+[4.414s] -- Detecting CXX compiler ABI info - done
+[4.420s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.420s] -- Detecting CXX compile features
+[4.420s] -- Detecting CXX compile features - done
+[4.495s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.810s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.166s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[5.441s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.441s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.443s] -- Added test 'lint_cmake' to check CMake code style
+[5.444s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.446s] -- Added test 'xmllint' to check XML markup files
+[5.469s] -- Configuring done (4.6s)
+[5.473s] -- Generating done (0.0s)
+[5.477s] -- Build files have been written to: /home/sho/ROS2_camera_NWS/build/robot_bringup
+[5.485s] Invoked command in '/home/sho/ROS2_camera_NWS/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake /home/sho/ROS2_camera_NWS/src/robot_bringup -DCMAKE_INSTALL_PREFIX=/home/sho/ROS2_camera_NWS/install/robot_bringup
+[5.486s] Invoking command in '/home/sho/ROS2_camera_NWS/build/robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/robot_bringup -- -j8 -l8
+[5.507s] Invoked command in '/home/sho/ROS2_camera_NWS/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/robot_bringup -- -j8 -l8
+[5.510s] Invoking command in '/home/sho/ROS2_camera_NWS/build/robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/robot_bringup
+[5.513s] -- Install configuration: ""
+[5.513s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/ament_index/resource_index/package_run_dependencies/robot_bringup
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/ament_index/resource_index/parent_prefix_path/robot_bringup
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/environment/ament_prefix_path.sh
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/environment/ament_prefix_path.dsv
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/environment/path.sh
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/environment/path.dsv
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/local_setup.bash
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/local_setup.sh
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/local_setup.zsh
+[5.514s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/local_setup.dsv
+[5.515s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/package.dsv
+[5.515s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/ament_index/resource_index/packages/robot_bringup
+[5.515s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/cmake/robot_bringupConfig.cmake
+[5.515s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/cmake/robot_bringupConfig-version.cmake
+[5.515s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_bringup/share/robot_bringup/package.xml
+[5.527s] Invoked command in '/home/sho/ROS2_camera_NWS/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/robot_bringup

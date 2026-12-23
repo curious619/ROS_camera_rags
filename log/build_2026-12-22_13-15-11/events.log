@@ -1,0 +1,308 @@
+[0.000000] (-) TimerEvent: {}
+[0.000267] (-) JobUnselected: {'identifier': 'arm_planner'}
+[0.000733] (-) JobUnselected: {'identifier': 'mcu_bridge'}
+[0.000805] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000828] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000846] (-) JobUnselected: {'identifier': 'target_mapper'}
+[0.000869] (rag_perception) JobQueued: {'identifier': 'rag_perception', 'dependencies': OrderedDict({'robot_msgs': '/home/sho/ROS2_camera_NWS/install/robot_msgs'})}
+[0.000904] (rag_perception) JobStarted: {'identifier': 'rag_perception'}
+[0.009381] (rag_perception) JobProgress: {'identifier': 'rag_perception', 'progress': 'cmake'}
+[0.010526] (rag_perception) JobProgress: {'identifier': 'rag_perception', 'progress': 'build'}
+[0.010695] (rag_perception) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--build', '/home/sho/ROS2_camera_NWS/build/rag_perception', '--', '-j8', '-l8'], 'cwd': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '3030', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2986,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2986', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/124fe4d0_1cb0_4fd9_b587_d987555a9d83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KJIR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[0.037189] (rag_perception) StdoutLine: {'line': b'[ 50%] Built target yolo_node\n'}
+[0.056434] (rag_perception) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o\x1b[0m\n'}
+[0.099065] (-) TimerEvent: {}
+[0.199771] (-) TimerEvent: {}
+[0.300274] (-) TimerEvent: {}
+[0.400623] (-) TimerEvent: {}
+[0.501100] (-) TimerEvent: {}
+[0.601362] (-) TimerEvent: {}
+[0.701742] (-) TimerEvent: {}
+[0.802103] (-) TimerEvent: {}
+[0.902363] (-) TimerEvent: {}
+[1.002629] (-) TimerEvent: {}
+[1.102894] (-) TimerEvent: {}
+[1.203255] (-) TimerEvent: {}
+[1.303693] (-) TimerEvent: {}
+[1.404144] (-) TimerEvent: {}
+[1.504459] (-) TimerEvent: {}
+[1.604727] (-) TimerEvent: {}
+[1.705086] (-) TimerEvent: {}
+[1.805394] (-) TimerEvent: {}
+[1.905722] (-) TimerEvent: {}
+[2.006088] (-) TimerEvent: {}
+[2.106360] (-) TimerEvent: {}
+[2.206621] (-) TimerEvent: {}
+[2.306888] (-) TimerEvent: {}
+[2.407141] (-) TimerEvent: {}
+[2.507414] (-) TimerEvent: {}
+[2.607674] (-) TimerEvent: {}
+[2.708025] (-) TimerEvent: {}
+[2.808282] (-) TimerEvent: {}
+[2.908546] (-) TimerEvent: {}
+[3.008833] (-) TimerEvent: {}
+[3.109224] (-) TimerEvent: {}
+[3.209505] (-) TimerEvent: {}
+[3.309776] (-) TimerEvent: {}
+[3.410127] (-) TimerEvent: {}
+[3.510367] (-) TimerEvent: {}
+[3.610634] (-) TimerEvent: {}
+[3.710911] (-) TimerEvent: {}
+[3.811277] (-) TimerEvent: {}
+[3.911546] (-) TimerEvent: {}
+[4.011820] (-) TimerEvent: {}
+[4.112110] (-) TimerEvent: {}
+[4.212368] (-) TimerEvent: {}
+[4.312630] (-) TimerEvent: {}
+[4.412978] (-) TimerEvent: {}
+[4.513332] (-) TimerEvent: {}
+[4.613595] (-) TimerEvent: {}
+[4.713860] (-) TimerEvent: {}
+[4.814121] (-) TimerEvent: {}
+[4.914360] (-) TimerEvent: {}
+[5.014617] (-) TimerEvent: {}
+[5.114877] (-) TimerEvent: {}
+[5.215229] (-) TimerEvent: {}
+[5.315496] (-) TimerEvent: {}
+[5.415766] (-) TimerEvent: {}
+[5.516129] (-) TimerEvent: {}
+[5.616379] (-) TimerEvent: {}
+[5.716642] (-) TimerEvent: {}
+[5.817001] (-) TimerEvent: {}
+[5.917357] (-) TimerEvent: {}
+[6.017623] (-) TimerEvent: {}
+[6.117977] (-) TimerEvent: {}
+[6.218342] (-) TimerEvent: {}
+[6.318728] (-) TimerEvent: {}
+[6.418998] (-) TimerEvent: {}
+[6.519346] (-) TimerEvent: {}
+[6.619694] (-) TimerEvent: {}
+[6.720072] (-) TimerEvent: {}
+[6.820344] (-) TimerEvent: {}
+[6.920605] (-) TimerEvent: {}
+[7.020947] (-) TimerEvent: {}
+[7.121300] (-) TimerEvent: {}
+[7.221600] (-) TimerEvent: {}
+[7.321970] (-) TimerEvent: {}
+[7.422244] (-) TimerEvent: {}
+[7.522600] (-) TimerEvent: {}
+[7.623102] (-) TimerEvent: {}
+[7.723475] (-) TimerEvent: {}
+[7.823862] (-) TimerEvent: {}
+[7.924232] (-) TimerEvent: {}
+[8.024568] (-) TimerEvent: {}
+[8.124969] (-) TimerEvent: {}
+[8.225371] (-) TimerEvent: {}
+[8.325724] (-) TimerEvent: {}
+[8.426140] (-) TimerEvent: {}
+[8.526482] (-) TimerEvent: {}
+[8.626840] (-) TimerEvent: {}
+[8.727269] (-) TimerEvent: {}
+[8.827610] (-) TimerEvent: {}
+[8.928035] (-) TimerEvent: {}
+[9.028388] (-) TimerEvent: {}
+[9.128718] (-) TimerEvent: {}
+[9.229130] (-) TimerEvent: {}
+[9.329492] (-) TimerEvent: {}
+[9.429856] (-) TimerEvent: {}
+[9.530285] (-) TimerEvent: {}
+[9.630626] (-) TimerEvent: {}
+[9.730990] (-) TimerEvent: {}
+[9.831400] (-) TimerEvent: {}
+[9.931862] (-) TimerEvent: {}
+[10.032395] (-) TimerEvent: {}
+[10.132951] (-) TimerEvent: {}
+[10.233525] (-) TimerEvent: {}
+[10.334012] (-) TimerEvent: {}
+[10.434522] (-) TimerEvent: {}
+[10.535147] (-) TimerEvent: {}
+[10.635550] (-) TimerEvent: {}
+[10.736045] (-) TimerEvent: {}
+[10.836507] (-) TimerEvent: {}
+[10.936992] (-) TimerEvent: {}
+[11.037438] (-) TimerEvent: {}
+[11.137896] (-) TimerEvent: {}
+[11.238413] (-) TimerEvent: {}
+[11.338850] (-) TimerEvent: {}
+[11.439344] (-) TimerEvent: {}
+[11.539688] (-) TimerEvent: {}
+[11.640083] (-) TimerEvent: {}
+[11.740453] (-) TimerEvent: {}
+[11.840926] (-) TimerEvent: {}
+[11.941742] (-) TimerEvent: {}
+[12.042104] (-) TimerEvent: {}
+[12.142492] (-) TimerEvent: {}
+[12.242968] (-) TimerEvent: {}
+[12.343401] (-) TimerEvent: {}
+[12.443774] (-) TimerEvent: {}
+[12.544200] (-) TimerEvent: {}
+[12.644569] (-) TimerEvent: {}
+[12.745005] (-) TimerEvent: {}
+[12.845474] (-) TimerEvent: {}
+[12.945899] (-) TimerEvent: {}
+[13.046450] (-) TimerEvent: {}
+[13.147070] (-) TimerEvent: {}
+[13.247428] (-) TimerEvent: {}
+[13.347766] (-) TimerEvent: {}
+[13.448193] (-) TimerEvent: {}
+[13.548636] (-) TimerEvent: {}
+[13.649059] (-) TimerEvent: {}
+[13.749515] (-) TimerEvent: {}
+[13.849995] (-) TimerEvent: {}
+[13.950444] (-) TimerEvent: {}
+[14.050888] (-) TimerEvent: {}
+[14.151348] (-) TimerEvent: {}
+[14.251843] (-) TimerEvent: {}
+[14.352291] (-) TimerEvent: {}
+[14.452725] (-) TimerEvent: {}
+[14.553148] (-) TimerEvent: {}
+[14.653603] (-) TimerEvent: {}
+[14.754046] (-) TimerEvent: {}
+[14.854432] (-) TimerEvent: {}
+[14.954859] (-) TimerEvent: {}
+[15.055309] (-) TimerEvent: {}
+[15.155735] (-) TimerEvent: {}
+[15.256309] (-) TimerEvent: {}
+[15.356930] (-) TimerEvent: {}
+[15.457381] (-) TimerEvent: {}
+[15.557809] (-) TimerEvent: {}
+[15.658152] (-) TimerEvent: {}
+[15.758554] (-) TimerEvent: {}
+[15.858976] (-) TimerEvent: {}
+[15.959401] (-) TimerEvent: {}
+[16.059854] (-) TimerEvent: {}
+[16.160306] (-) TimerEvent: {}
+[16.260653] (-) TimerEvent: {}
+[16.361069] (-) TimerEvent: {}
+[16.461482] (-) TimerEvent: {}
+[16.561857] (-) TimerEvent: {}
+[16.662311] (-) TimerEvent: {}
+[16.762758] (-) TimerEvent: {}
+[16.863381] (-) TimerEvent: {}
+[16.963736] (-) TimerEvent: {}
+[17.064216] (-) TimerEvent: {}
+[17.164705] (-) TimerEvent: {}
+[17.265172] (-) TimerEvent: {}
+[17.365534] (-) TimerEvent: {}
+[17.465961] (-) TimerEvent: {}
+[17.566342] (-) TimerEvent: {}
+[17.666689] (-) TimerEvent: {}
+[17.767121] (-) TimerEvent: {}
+[17.867693] (-) TimerEvent: {}
+[17.968306] (-) TimerEvent: {}
+[18.068761] (-) TimerEvent: {}
+[18.169374] (-) TimerEvent: {}
+[18.269762] (-) TimerEvent: {}
+[18.370345] (-) TimerEvent: {}
+[18.470947] (-) TimerEvent: {}
+[18.571451] (-) TimerEvent: {}
+[18.672154] (-) TimerEvent: {}
+[18.772802] (-) TimerEvent: {}
+[18.873551] (-) TimerEvent: {}
+[18.974336] (-) TimerEvent: {}
+[19.075047] (-) TimerEvent: {}
+[19.158317] (rag_perception) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library librag_perception_component.so\x1b[0m\n'}
+[19.175295] (-) TimerEvent: {}
+[19.275867] (-) TimerEvent: {}
+[19.376549] (-) TimerEvent: {}
+[19.477293] (-) TimerEvent: {}
+[19.577792] (-) TimerEvent: {}
+[19.678364] (-) TimerEvent: {}
+[19.778887] (-) TimerEvent: {}
+[19.879445] (-) TimerEvent: {}
+[19.980031] (-) TimerEvent: {}
+[20.080631] (-) TimerEvent: {}
+[20.181236] (-) TimerEvent: {}
+[20.281742] (-) TimerEvent: {}
+[20.382342] (-) TimerEvent: {}
+[20.482845] (-) TimerEvent: {}
+[20.583333] (-) TimerEvent: {}
+[20.683813] (-) TimerEvent: {}
+[20.784408] (-) TimerEvent: {}
+[20.884999] (-) TimerEvent: {}
+[20.985565] (-) TimerEvent: {}
+[21.086157] (-) TimerEvent: {}
+[21.186755] (-) TimerEvent: {}
+[21.287320] (-) TimerEvent: {}
+[21.387867] (-) TimerEvent: {}
+[21.488463] (-) TimerEvent: {}
+[21.589057] (-) TimerEvent: {}
+[21.689566] (-) TimerEvent: {}
+[21.790139] (-) TimerEvent: {}
+[21.890715] (-) TimerEvent: {}
+[21.991337] (-) TimerEvent: {}
+[22.091770] (-) TimerEvent: {}
+[22.192352] (-) TimerEvent: {}
+[22.292861] (-) TimerEvent: {}
+[22.393449] (-) TimerEvent: {}
+[22.494070] (-) TimerEvent: {}
+[22.594585] (-) TimerEvent: {}
+[22.695174] (-) TimerEvent: {}
+[22.795688] (-) TimerEvent: {}
+[22.896239] (-) TimerEvent: {}
+[22.996681] (-) TimerEvent: {}
+[23.097290] (-) TimerEvent: {}
+[23.197756] (-) TimerEvent: {}
+[23.298262] (-) TimerEvent: {}
+[23.398742] (-) TimerEvent: {}
+[23.499327] (-) TimerEvent: {}
+[23.599798] (-) TimerEvent: {}
+[23.700319] (-) TimerEvent: {}
+[23.800737] (-) TimerEvent: {}
+[23.901265] (-) TimerEvent: {}
+[24.001767] (-) TimerEvent: {}
+[24.102318] (-) TimerEvent: {}
+[24.202853] (-) TimerEvent: {}
+[24.303474] (-) TimerEvent: {}
+[24.404068] (-) TimerEvent: {}
+[24.504608] (-) TimerEvent: {}
+[24.605306] (-) TimerEvent: {}
+[24.705936] (-) TimerEvent: {}
+[24.806624] (-) TimerEvent: {}
+[24.907234] (-) TimerEvent: {}
+[25.007760] (-) TimerEvent: {}
+[25.047074] (rag_perception) StdoutLine: {'line': b'[100%] Built target rag_perception_component\n'}
+[25.054067] (rag_perception) CommandEnded: {'returncode': 0}
+[25.055102] (rag_perception) JobProgress: {'identifier': 'rag_perception', 'progress': 'install'}
+[25.061247] (rag_perception) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--install', '/home/sho/ROS2_camera_NWS/build/rag_perception'], 'cwd': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '3030', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2986,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2986', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/124fe4d0_1cb0_4fd9_b587_d987555a9d83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KJIR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[25.066140] (rag_perception) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[25.085386] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node\n'}
+[25.108002] (-) TimerEvent: {}
+[25.140266] (rag_perception) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node" to ""\n'}
+[25.140562] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so\n'}
+[25.143856] (rag_perception) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so" to ""\n'}
+[25.144102] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include\n'}
+[25.144244] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception\n'}
+[25.144339] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/depth_utils.hpp\n'}
+[25.144425] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/yolo_ov.hpp\n'}
+[25.144506] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config\n'}
+[25.144589] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config/perception.yaml\n'}
+[25.155713] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models\n'}
+[25.155997] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model\n'}
+[25.156122] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/metadata.yaml\n'}
+[25.156248] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.xml\n'}
+[25.156517] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.bin\n'}
+[25.173047] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model\n'}
+[25.173318] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/metadata.yaml\n'}
+[25.173462] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.bin\n'}
+[25.190603] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.xml\n'}
+[25.191178] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/package_run_dependencies/rag_perception\n'}
+[25.205962] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/parent_prefix_path/rag_perception\n'}
+[25.208167] (-) TimerEvent: {}
+[25.216061] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.sh\n'}
+[25.237842] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.dsv\n'}
+[25.239282] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.sh\n'}
+[25.240606] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.dsv\n'}
+[25.242051] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.bash\n'}
+[25.243369] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.sh\n'}
+[25.244579] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.zsh\n'}
+[25.245673] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.dsv\n'}
+[25.247351] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.dsv\n'}
+[25.248533] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/packages/rag_perception\n'}
+[25.248747] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/rclcpp_components/rag_perception\n'}
+[25.249590] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig.cmake\n'}
+[25.249822] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig-version.cmake\n'}
+[25.249959] (rag_perception) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.xml\n'}
+[25.252240] (rag_perception) CommandEnded: {'returncode': 0}
+[25.303574] (rag_perception) JobEnded: {'identifier': 'rag_perception', 'rc': 0}
+[25.305387] (-) EventReactorShutdown: {}

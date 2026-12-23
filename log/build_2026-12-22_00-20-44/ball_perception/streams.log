@@ -1,0 +1,34 @@
+[4.905s] Invoking command in '/home/sho/ROS2_camera_NWS/src/ball_perception': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/build/ball_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ball_perception build --build-base /home/sho/ROS2_camera_NWS/build/ball_perception/build install --record /home/sho/ROS2_camera_NWS/build/ball_perception/install.log --install-scripts $base/lib/ball_perception --single-version-externally-managed install_data
+[5.061s] running egg_info
+[5.071s] creating ../../build/ball_perception/ball_perception.egg-info
+[5.071s] writing ../../build/ball_perception/ball_perception.egg-info/PKG-INFO
+[5.071s] writing dependency_links to ../../build/ball_perception/ball_perception.egg-info/dependency_links.txt
+[5.071s] writing requirements to ../../build/ball_perception/ball_perception.egg-info/requires.txt
+[5.071s] writing top-level names to ../../build/ball_perception/ball_perception.egg-info/top_level.txt
+[5.071s] writing manifest file '../../build/ball_perception/ball_perception.egg-info/SOURCES.txt'
+[5.091s] reading manifest file '../../build/ball_perception/ball_perception.egg-info/SOURCES.txt'
+[5.091s] writing manifest file '../../build/ball_perception/ball_perception.egg-info/SOURCES.txt'
+[5.091s] running build
+[5.091s] running build_py
+[5.092s] creating /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception
+[5.092s] copying ball_perception/depth_utils.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception
+[5.092s] copying ball_perception/yolo_node.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception
+[5.092s] copying ball_perception/__init__.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception
+[5.092s] running install
+[5.094s] running install_lib
+[5.104s] creating /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception
+[5.104s] copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception/depth_utils.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception
+[5.104s] copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception/yolo_node.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception
+[5.104s] copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/ball_perception/__init__.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception
+[5.104s] byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception/depth_utils.py to depth_utils.cpython-312.pyc
+[5.104s] byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception/yolo_node.py to yolo_node.cpython-312.pyc
+[5.104s] byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception/__init__.py to __init__.cpython-312.pyc
+[5.104s] running install_data
+[5.104s] creating /home/sho/ROS2_camera_NWS/install/ball_perception/share/ament_index/resource_index/packages
+[5.105s] copying resource/ball_perception -> /home/sho/ROS2_camera_NWS/install/ball_perception/share/ament_index/resource_index/packages
+[5.105s] copying package.xml -> /home/sho/ROS2_camera_NWS/install/ball_perception/share/ball_perception
+[5.105s] running install_egg_info
+[5.114s] Copying ../../build/ball_perception/ball_perception.egg-info to /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception-0.0.0-py3.12.egg-info
+[5.114s] running install_scripts
+[5.133s] writing list of installed files to '/home/sho/ROS2_camera_NWS/build/ball_perception/install.log'
+[5.145s] Invoked command in '/home/sho/ROS2_camera_NWS/src/ball_perception' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/build/ball_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ball_perception build --build-base /home/sho/ROS2_camera_NWS/build/ball_perception/build install --record /home/sho/ROS2_camera_NWS/build/ball_perception/install.log --install-scripts $base/lib/ball_perception --single-version-externally-managed install_data

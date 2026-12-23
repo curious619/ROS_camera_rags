@@ -1,0 +1,2 @@
+source;share/target_mapper/environment/ament_prefix_path.sh
+source;share/target_mapper/environment/path.sh

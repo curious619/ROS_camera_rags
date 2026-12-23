@@ -1,0 +1,4 @@
+source;share/target_mapper/local_setup.bash
+source;share/target_mapper/local_setup.dsv
+source;share/target_mapper/local_setup.sh
+source;share/target_mapper/local_setup.zsh

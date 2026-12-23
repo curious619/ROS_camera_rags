@@ -1,0 +1,208 @@
+[0.000000] (-) TimerEvent: {}
+[0.000529] (-) JobUnselected: {'identifier': 'arm_planner'}
+[0.000614] (-) JobUnselected: {'identifier': 'mcu_bridge'}
+[0.000658] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000688] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000717] (-) JobUnselected: {'identifier': 'target_mapper'}
+[0.000756] (rag_perception) JobQueued: {'identifier': 'rag_perception', 'dependencies': OrderedDict({'robot_msgs': '/home/sho/ROS2_camera_NWS/install/robot_msgs'})}
+[0.000824] (rag_perception) JobStarted: {'identifier': 'rag_perception'}
+[0.018976] (rag_perception) JobProgress: {'identifier': 'rag_perception', 'progress': 'cmake'}
+[0.020575] (rag_perception) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '/home/sho/ROS2_camera_NWS/src/rag_perception', '-DCMAKE_INSTALL_PREFIX=/home/sho/ROS2_camera_NWS/install/rag_perception'], 'cwd': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS/src/rag_perception', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '2998', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2964,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2964', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/bfb0314f_2465_4ab5_a823_b570c7c90137', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.Z0MR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[0.098237] (-) TimerEvent: {}
+[0.198849] (-) TimerEvent: {}
+[0.223911] (rag_perception) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.299112] (-) TimerEvent: {}
+[0.392791] (rag_perception) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.399282] (-) TimerEvent: {}
+[0.434338] (rag_perception) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.499466] (-) TimerEvent: {}
+[0.547035] (rag_perception) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.563873] (rag_perception) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.565188] (rag_perception) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.567357] (rag_perception) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.586017] (rag_perception) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.599693] (-) TimerEvent: {}
+[0.700345] (-) TimerEvent: {}
+[0.710378] (rag_perception) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.727591] (rag_perception) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.728083] (rag_perception) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.728567] (rag_perception) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.731908] (rag_perception) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.800501] (-) TimerEvent: {}
+[0.901189] (-) TimerEvent: {}
+[0.978955] (rag_perception) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.001350] (-) TimerEvent: {}
+[1.101894] (-) TimerEvent: {}
+[1.197170] (rag_perception) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.202079] (-) TimerEvent: {}
+[1.284102] (rag_perception) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.302210] (-) TimerEvent: {}
+[1.303958] (rag_perception) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.325931] (rag_perception) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.348046] (rag_perception) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.402488] (-) TimerEvent: {}
+[1.503050] (-) TimerEvent: {}
+[1.603534] (-) TimerEvent: {}
+[1.704009] (-) TimerEvent: {}
+[1.709916] (rag_perception) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.736418] (rag_perception) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.804180] (-) TimerEvent: {}
+[1.904665] (-) TimerEvent: {}
+[2.005251] (-) TimerEvent: {}
+[2.106003] (-) TimerEvent: {}
+[2.125845] (rag_perception) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.204215] (rag_perception) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.206103] (-) TimerEvent: {}
+[2.250625] (rag_perception) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.306315] (-) TimerEvent: {}
+[2.406802] (-) TimerEvent: {}
+[2.507367] (-) TimerEvent: {}
+[2.607856] (-) TimerEvent: {}
+[2.641210] (rag_perception) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.21 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[2.708009] (-) TimerEvent: {}
+[2.803626] (rag_perception) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[2.808108] (-) TimerEvent: {}
+[2.849350] (rag_perception) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.908361] (-) TimerEvent: {}
+[2.971676] (rag_perception) StdoutLine: {'line': b'-- Found realsense2_camera_msgs: 4.58.1 (/opt/ros/jazzy/share/realsense2_camera_msgs/cmake)\n'}
+[3.008511] (-) TimerEvent: {}
+[3.109026] (-) TimerEvent: {}
+[3.209519] (-) TimerEvent: {}
+[3.282504] (rag_perception) StdoutLine: {'line': b'-- Found robot_msgs: 0.0.1 (/home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake)\n'}
+[3.309775] (-) TimerEvent: {}
+[3.355086] (rag_perception) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.6.0") \n'}
+[3.370257] (rag_perception) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.410069] (-) TimerEvent: {}
+[3.510702] (-) TimerEvent: {}
+[3.519256] (rag_perception) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.522098] (rag_perception) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.610920] (-) TimerEvent: {}
+[3.691246] (rag_perception) StdoutLine: {'line': b'-- Configuring done (3.7s)\n'}
+[3.711179] (-) TimerEvent: {}
+[3.740099] (rag_perception) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[3.750003] (rag_perception) StdoutLine: {'line': b'-- Build files have been written to: /home/sho/ROS2_camera_NWS/build/rag_perception\n'}
+[3.774580] (rag_perception) CommandEnded: {'returncode': 0}
+[3.775869] (rag_perception) JobProgress: {'identifier': 'rag_perception', 'progress': 'build'}
+[3.775895] (rag_perception) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--build', '/home/sho/ROS2_camera_NWS/build/rag_perception', '--', '-j8', '-l8'], 'cwd': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS/src/rag_perception', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '2998', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2964,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2964', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/bfb0314f_2465_4ab5_a823_b570c7c90137', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.Z0MR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/rag_perception', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[3.810179] (rag_perception) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o\x1b[0m\n'}
+[3.810541] (rag_perception) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/yolo_node.dir/rclcpp_components/node_main_yolo_node.cpp.o\x1b[0m\n'}
+[3.811206] (-) TimerEvent: {}
+[3.911563] (-) TimerEvent: {}
+[4.012172] (-) TimerEvent: {}
+[4.112669] (-) TimerEvent: {}
+[4.213253] (-) TimerEvent: {}
+[4.313745] (-) TimerEvent: {}
+[4.414340] (-) TimerEvent: {}
+[4.514832] (-) TimerEvent: {}
+[4.615368] (-) TimerEvent: {}
+[4.715945] (-) TimerEvent: {}
+[4.816475] (-) TimerEvent: {}
+[4.917077] (-) TimerEvent: {}
+[5.017645] (-) TimerEvent: {}
+[5.118241] (-) TimerEvent: {}
+[5.218846] (-) TimerEvent: {}
+[5.319465] (-) TimerEvent: {}
+[5.420127] (-) TimerEvent: {}
+[5.520632] (-) TimerEvent: {}
+[5.621195] (-) TimerEvent: {}
+[5.721775] (-) TimerEvent: {}
+[5.822423] (-) TimerEvent: {}
+[5.922933] (-) TimerEvent: {}
+[6.023447] (-) TimerEvent: {}
+[6.123942] (-) TimerEvent: {}
+[6.224418] (-) TimerEvent: {}
+[6.325076] (-) TimerEvent: {}
+[6.425590] (-) TimerEvent: {}
+[6.526086] (-) TimerEvent: {}
+[6.626613] (-) TimerEvent: {}
+[6.727196] (-) TimerEvent: {}
+[6.827706] (-) TimerEvent: {}
+[6.928313] (-) TimerEvent: {}
+[7.028820] (-) TimerEvent: {}
+[7.129280] (-) TimerEvent: {}
+[7.229785] (-) TimerEvent: {}
+[7.330364] (-) TimerEvent: {}
+[7.430943] (-) TimerEvent: {}
+[7.531461] (-) TimerEvent: {}
+[7.633332] (-) TimerEvent: {}
+[7.733837] (-) TimerEvent: {}
+[7.834331] (-) TimerEvent: {}
+[7.934971] (-) TimerEvent: {}
+[8.035414] (-) TimerEvent: {}
+[8.135817] (-) TimerEvent: {}
+[8.236226] (-) TimerEvent: {}
+[8.336615] (-) TimerEvent: {}
+[8.436954] (-) TimerEvent: {}
+[8.537299] (-) TimerEvent: {}
+[8.637855] (-) TimerEvent: {}
+[8.738228] (-) TimerEvent: {}
+[8.838557] (-) TimerEvent: {}
+[8.938880] (-) TimerEvent: {}
+[9.039210] (-) TimerEvent: {}
+[9.139541] (-) TimerEvent: {}
+[9.239908] (-) TimerEvent: {}
+[9.340330] (-) TimerEvent: {}
+[9.440733] (-) TimerEvent: {}
+[9.541169] (-) TimerEvent: {}
+[9.641513] (-) TimerEvent: {}
+[9.741846] (-) TimerEvent: {}
+[9.842183] (-) TimerEvent: {}
+[9.942525] (-) TimerEvent: {}
+[10.042939] (-) TimerEvent: {}
+[10.143322] (-) TimerEvent: {}
+[10.157956] (rag_perception) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/rag_perception/src/yolo_component.cpp:22\x1b[m\x1b[K:\n'}
+[10.158281] (rag_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Krag_perception::ExtractResult rag_perception::\x1b[01;32m\x1b[Kextract_from_mask_roi\x1b[m\x1b[K(const cv::Mat&, const cv::Mat&, const cv::Rect&, float, float, float, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.158377] (rag_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:61:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kunable to deduce \xe2\x80\x98\x1b[01m\x1b[Kstd::initializer_list<auto>&&\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[K{(& eroded), (& roi_mask)}\x1b[m\x1b[K\xe2\x80\x99\n'}
+[10.158456] (rag_perception) StderrLine: {'line': b'   61 |   for (const cv::Mat * region : {&eroded, &roi_mask\x1b[01;31m\x1b[K}\x1b[m\x1b[K) {\n'}
+[10.158529] (rag_perception) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[10.158600] (rag_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:61:52:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  deduced conflicting types for parameter \xe2\x80\x98\x1b[01m\x1b[Kauto\x1b[m\x1b[K\xe2\x80\x99 (\xe2\x80\x98\x1b[01m\x1b[Kcv::Mat*\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kconst cv::Mat*\x1b[m\x1b[K\xe2\x80\x99)\n'}
+[10.243439] (-) TimerEvent: {}
+[10.343755] (-) TimerEvent: {}
+[10.444175] (-) TimerEvent: {}
+[10.459117] (rag_perception) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable yolo_node\x1b[0m\n'}
+[10.544309] (-) TimerEvent: {}
+[10.644637] (-) TimerEvent: {}
+[10.745016] (-) TimerEvent: {}
+[10.845353] (-) TimerEvent: {}
+[10.945721] (-) TimerEvent: {}
+[11.046137] (-) TimerEvent: {}
+[11.146481] (-) TimerEvent: {}
+[11.246803] (-) TimerEvent: {}
+[11.272325] (rag_perception) StdoutLine: {'line': b'[ 75%] Built target yolo_node\n'}
+[11.346990] (-) TimerEvent: {}
+[11.447214] (-) TimerEvent: {}
+[11.547516] (-) TimerEvent: {}
+[11.647780] (-) TimerEvent: {}
+[11.748126] (-) TimerEvent: {}
+[11.848409] (-) TimerEvent: {}
+[11.948790] (-) TimerEvent: {}
+[12.049143] (-) TimerEvent: {}
+[12.149502] (-) TimerEvent: {}
+[12.249805] (-) TimerEvent: {}
+[12.350175] (-) TimerEvent: {}
+[12.450443] (-) TimerEvent: {}
+[12.550704] (-) TimerEvent: {}
+[12.650964] (-) TimerEvent: {}
+[12.751214] (-) TimerEvent: {}
+[12.851474] (-) TimerEvent: {}
+[12.951844] (-) TimerEvent: {}
+[13.052113] (-) TimerEvent: {}
+[13.152419] (-) TimerEvent: {}
+[13.252689] (-) TimerEvent: {}
+[13.353030] (-) TimerEvent: {}
+[13.453307] (-) TimerEvent: {}
+[13.553570] (-) TimerEvent: {}
+[13.653895] (-) TimerEvent: {}
+[13.754282] (-) TimerEvent: {}
+[13.854553] (-) TimerEvent: {}
+[13.954813] (-) TimerEvent: {}
+[14.055069] (-) TimerEvent: {}
+[14.155328] (-) TimerEvent: {}
+[14.255587] (-) TimerEvent: {}
+[14.355853] (-) TimerEvent: {}
+[14.374766] (rag_perception) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rag_perception_component.dir/build.make:76: CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 1\n'}
+[14.375049] (rag_perception) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rag_perception_component.dir/all] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 2\n'}
+[14.375141] (rag_perception) StderrLine: {'line': b'gmake: *** [Makefile:146: all] \xe3\x82\xa8\xe3\x83\xa9\xe3\x83\xbc 2\n'}
+[14.376665] (rag_perception) CommandEnded: {'returncode': 2}
+[14.384124] (rag_perception) JobEnded: {'identifier': 'rag_perception', 'rc': 2}
+[14.394930] (-) EventReactorShutdown: {}

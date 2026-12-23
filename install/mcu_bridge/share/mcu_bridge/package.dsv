@@ -1,0 +1,6 @@
+source;share/mcu_bridge/hook/cmake_prefix_path.dsv
+source;share/mcu_bridge/hook/cmake_prefix_path.sh
+source;share/mcu_bridge/local_setup.bash
+source;share/mcu_bridge/local_setup.dsv
+source;share/mcu_bridge/local_setup.sh
+source;share/mcu_bridge/local_setup.zsh

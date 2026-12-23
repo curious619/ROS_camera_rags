@@ -1,0 +1,43 @@
+[0.012s] Invoking command in '/home/sho/ROS2_camera_NWS/build/rag_perception': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/target_mapper/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/rag_perception -- -j8 -l8
+[1.250s] [ 50%] Built target yolo_node
+[1.295s] [ 75%] [32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o[0m
+[29.562s] [100%] [32m[1mLinking CXX shared library librag_perception_component.so[0m
+[34.783s] Built target rag_perception_component
+[34.789s] Invoked command in '/home/sho/ROS2_camera_NWS/build/rag_perception' returned '0': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/target_mapper/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/rag_perception -- -j8 -l8
+[34.843s] Invoking command in '/home/sho/ROS2_camera_NWS/build/rag_perception': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/target_mapper/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/rag_perception
+[34.873s] -- Install configuration: ""
+[34.971s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/rag_perception/yolo_node
+[35.009s] -- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so
+[35.013s] -- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/rag_perception/lib/librag_perception_component.so" to ""
+[35.013s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include
+[35.030s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception
+[35.031s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/depth_utils.hpp
+[35.031s] -- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/include/rag_perception/yolo_ov.hpp
+[35.031s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config
+[35.033s] -- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/config/perception.yaml
+[35.033s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models
+[35.063s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model
+[35.087s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/metadata.yaml
+[35.088s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.xml
+[35.088s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n_openvino_model/yolov8n.bin
+[35.088s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model
+[35.089s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/metadata.yaml
+[35.090s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.bin
+[35.090s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.xml
+[35.092s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/package_run_dependencies/rag_perception
+[35.093s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/parent_prefix_path/rag_perception
+[35.093s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.sh
+[35.093s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.dsv
+[35.093s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.sh
+[35.093s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/path.dsv
+[35.094s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.bash
+[35.094s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.sh
+[35.094s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.zsh
+[35.094s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/local_setup.dsv
+[35.094s] -- Installing: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.dsv
+[35.096s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/packages/rag_perception
+[35.097s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/rclcpp_components/rag_perception
+[35.097s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig.cmake
+[35.098s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/cmake/rag_perceptionConfig-version.cmake
+[35.098s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/package.xml
+[35.101s] Invoked command in '/home/sho/ROS2_camera_NWS/build/rag_perception' returned '0': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/target_mapper/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/rag_perception

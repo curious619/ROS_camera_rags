@@ -1,0 +1,20 @@
+[0.598s] Invoking command in '/home/sho/ROS2_camera_NWS/build/mcu_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/mcu_bridge -- -j8 -l8
+[0.775s] Invoked command in '/home/sho/ROS2_camera_NWS/build/mcu_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/mcu_bridge -- -j8 -l8
+[0.861s] Invoking command in '/home/sho/ROS2_camera_NWS/build/mcu_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/mcu_bridge
+[0.865s] -- Install configuration: ""
+[0.865s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/package_run_dependencies/mcu_bridge
+[0.865s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/parent_prefix_path/mcu_bridge
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/ament_prefix_path.sh
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/ament_prefix_path.dsv
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/path.sh
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/environment/path.dsv
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.bash
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.sh
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.zsh
+[0.866s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/local_setup.dsv
+[0.867s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/package.dsv
+[0.867s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/ament_index/resource_index/packages/mcu_bridge
+[0.867s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/cmake/mcu_bridgeConfig.cmake
+[0.867s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/cmake/mcu_bridgeConfig-version.cmake
+[0.867s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/mcu_bridge/share/mcu_bridge/package.xml
+[0.889s] Invoked command in '/home/sho/ROS2_camera_NWS/build/mcu_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/mcu_bridge

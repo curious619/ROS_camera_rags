@@ -1,0 +1,227 @@
+[0.000000] (-) TimerEvent: {}
+[0.000239] (-) JobUnselected: {'identifier': 'arm_planner'}
+[0.000537] (-) JobUnselected: {'identifier': 'mcu_bridge'}
+[0.000804] (-) JobUnselected: {'identifier': 'rag_perception'}
+[0.000847] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000882] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000969] (target_mapper) JobQueued: {'identifier': 'target_mapper', 'dependencies': OrderedDict({'robot_msgs': '/home/sho/ROS2_camera_NWS/install/robot_msgs'})}
+[0.001019] (target_mapper) JobStarted: {'identifier': 'target_mapper'}
+[0.013600] (target_mapper) JobProgress: {'identifier': 'target_mapper', 'progress': 'cmake'}
+[0.014486] (target_mapper) JobProgress: {'identifier': 'target_mapper', 'progress': 'build'}
+[0.015211] (target_mapper) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--build', '/home/sho/ROS2_camera_NWS/build/target_mapper', '--', '-j8', '-l8'], 'cwd': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '3030', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2986,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2986', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/124fe4d0_1cb0_4fd9_b587_d987555a9d83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KJIR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[0.055180] (target_mapper) StdoutLine: {'line': b'[ 50%] Built target mapper_node\n'}
+[0.058981] (target_mapper) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o\x1b[0m\n'}
+[0.099651] (-) TimerEvent: {}
+[0.200085] (-) TimerEvent: {}
+[0.300536] (-) TimerEvent: {}
+[0.400902] (-) TimerEvent: {}
+[0.501278] (-) TimerEvent: {}
+[0.601712] (-) TimerEvent: {}
+[0.702089] (-) TimerEvent: {}
+[0.802499] (-) TimerEvent: {}
+[0.902863] (-) TimerEvent: {}
+[1.003239] (-) TimerEvent: {}
+[1.103665] (-) TimerEvent: {}
+[1.204007] (-) TimerEvent: {}
+[1.304382] (-) TimerEvent: {}
+[1.404815] (-) TimerEvent: {}
+[1.505163] (-) TimerEvent: {}
+[1.605536] (-) TimerEvent: {}
+[1.705943] (-) TimerEvent: {}
+[1.806299] (-) TimerEvent: {}
+[1.906626] (-) TimerEvent: {}
+[2.007186] (-) TimerEvent: {}
+[2.107604] (-) TimerEvent: {}
+[2.207948] (-) TimerEvent: {}
+[2.308304] (-) TimerEvent: {}
+[2.408739] (-) TimerEvent: {}
+[2.509080] (-) TimerEvent: {}
+[2.609491] (-) TimerEvent: {}
+[2.709920] (-) TimerEvent: {}
+[2.810258] (-) TimerEvent: {}
+[2.910627] (-) TimerEvent: {}
+[3.011082] (-) TimerEvent: {}
+[3.111693] (-) TimerEvent: {}
+[3.212036] (-) TimerEvent: {}
+[3.312369] (-) TimerEvent: {}
+[3.412988] (-) TimerEvent: {}
+[3.513313] (-) TimerEvent: {}
+[3.613641] (-) TimerEvent: {}
+[3.714020] (-) TimerEvent: {}
+[3.814410] (-) TimerEvent: {}
+[3.914811] (-) TimerEvent: {}
+[4.015141] (-) TimerEvent: {}
+[4.115522] (-) TimerEvent: {}
+[4.215836] (-) TimerEvent: {}
+[4.316168] (-) TimerEvent: {}
+[4.416493] (-) TimerEvent: {}
+[4.516821] (-) TimerEvent: {}
+[4.617189] (-) TimerEvent: {}
+[4.717552] (-) TimerEvent: {}
+[4.817949] (-) TimerEvent: {}
+[4.918308] (-) TimerEvent: {}
+[5.018730] (-) TimerEvent: {}
+[5.119081] (-) TimerEvent: {}
+[5.219402] (-) TimerEvent: {}
+[5.319719] (-) TimerEvent: {}
+[5.420084] (-) TimerEvent: {}
+[5.520504] (-) TimerEvent: {}
+[5.620923] (-) TimerEvent: {}
+[5.721289] (-) TimerEvent: {}
+[5.821638] (-) TimerEvent: {}
+[5.921992] (-) TimerEvent: {}
+[6.022336] (-) TimerEvent: {}
+[6.122769] (-) TimerEvent: {}
+[6.223112] (-) TimerEvent: {}
+[6.323542] (-) TimerEvent: {}
+[6.423918] (-) TimerEvent: {}
+[6.524282] (-) TimerEvent: {}
+[6.624707] (-) TimerEvent: {}
+[6.725063] (-) TimerEvent: {}
+[6.825427] (-) TimerEvent: {}
+[6.925830] (-) TimerEvent: {}
+[7.026158] (-) TimerEvent: {}
+[7.126572] (-) TimerEvent: {}
+[7.226918] (-) TimerEvent: {}
+[7.327243] (-) TimerEvent: {}
+[7.427666] (-) TimerEvent: {}
+[7.528026] (-) TimerEvent: {}
+[7.628362] (-) TimerEvent: {}
+[7.728791] (-) TimerEvent: {}
+[7.829138] (-) TimerEvent: {}
+[7.929529] (-) TimerEvent: {}
+[8.029852] (-) TimerEvent: {}
+[8.130223] (-) TimerEvent: {}
+[8.230551] (-) TimerEvent: {}
+[8.330904] (-) TimerEvent: {}
+[8.431236] (-) TimerEvent: {}
+[8.531579] (-) TimerEvent: {}
+[8.631976] (-) TimerEvent: {}
+[8.732350] (-) TimerEvent: {}
+[8.832787] (-) TimerEvent: {}
+[8.933152] (-) TimerEvent: {}
+[9.033495] (-) TimerEvent: {}
+[9.133895] (-) TimerEvent: {}
+[9.234227] (-) TimerEvent: {}
+[9.334646] (-) TimerEvent: {}
+[9.435008] (-) TimerEvent: {}
+[9.535351] (-) TimerEvent: {}
+[9.635724] (-) TimerEvent: {}
+[9.736066] (-) TimerEvent: {}
+[9.836475] (-) TimerEvent: {}
+[9.936921] (-) TimerEvent: {}
+[10.037325] (-) TimerEvent: {}
+[10.137900] (-) TimerEvent: {}
+[10.238349] (-) TimerEvent: {}
+[10.338856] (-) TimerEvent: {}
+[10.439300] (-) TimerEvent: {}
+[10.539790] (-) TimerEvent: {}
+[10.640138] (-) TimerEvent: {}
+[10.740676] (-) TimerEvent: {}
+[10.841303] (-) TimerEvent: {}
+[10.941794] (-) TimerEvent: {}
+[11.042191] (-) TimerEvent: {}
+[11.142559] (-) TimerEvent: {}
+[11.242996] (-) TimerEvent: {}
+[11.343469] (-) TimerEvent: {}
+[11.443933] (-) TimerEvent: {}
+[11.544353] (-) TimerEvent: {}
+[11.644928] (-) TimerEvent: {}
+[11.745307] (-) TimerEvent: {}
+[11.845732] (-) TimerEvent: {}
+[11.946104] (-) TimerEvent: {}
+[12.046546] (-) TimerEvent: {}
+[12.147075] (-) TimerEvent: {}
+[12.247595] (-) TimerEvent: {}
+[12.348049] (-) TimerEvent: {}
+[12.448416] (-) TimerEvent: {}
+[12.548740] (-) TimerEvent: {}
+[12.649087] (-) TimerEvent: {}
+[12.749528] (-) TimerEvent: {}
+[12.849926] (-) TimerEvent: {}
+[12.950308] (-) TimerEvent: {}
+[13.050798] (-) TimerEvent: {}
+[13.151221] (-) TimerEvent: {}
+[13.251807] (-) TimerEvent: {}
+[13.352360] (-) TimerEvent: {}
+[13.452805] (-) TimerEvent: {}
+[13.553154] (-) TimerEvent: {}
+[13.653616] (-) TimerEvent: {}
+[13.754036] (-) TimerEvent: {}
+[13.854411] (-) TimerEvent: {}
+[13.954860] (-) TimerEvent: {}
+[14.055260] (-) TimerEvent: {}
+[14.155737] (-) TimerEvent: {}
+[14.256134] (-) TimerEvent: {}
+[14.356623] (-) TimerEvent: {}
+[14.456992] (-) TimerEvent: {}
+[14.557425] (-) TimerEvent: {}
+[14.657783] (-) TimerEvent: {}
+[14.758212] (-) TimerEvent: {}
+[14.858828] (-) TimerEvent: {}
+[14.959196] (-) TimerEvent: {}
+[15.059824] (-) TimerEvent: {}
+[15.160474] (-) TimerEvent: {}
+[15.260903] (-) TimerEvent: {}
+[15.361334] (-) TimerEvent: {}
+[15.461785] (-) TimerEvent: {}
+[15.562331] (-) TimerEvent: {}
+[15.662941] (-) TimerEvent: {}
+[15.763429] (-) TimerEvent: {}
+[15.864067] (-) TimerEvent: {}
+[15.964611] (-) TimerEvent: {}
+[16.065257] (-) TimerEvent: {}
+[16.165888] (-) TimerEvent: {}
+[16.266499] (-) TimerEvent: {}
+[16.366974] (-) TimerEvent: {}
+[16.467610] (-) TimerEvent: {}
+[16.568086] (-) TimerEvent: {}
+[16.668610] (-) TimerEvent: {}
+[16.769073] (-) TimerEvent: {}
+[16.869820] (-) TimerEvent: {}
+[16.970422] (-) TimerEvent: {}
+[17.004174] (target_mapper) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libtarget_mapper_component.so\x1b[0m\n'}
+[17.070799] (-) TimerEvent: {}
+[17.171476] (-) TimerEvent: {}
+[17.272187] (-) TimerEvent: {}
+[17.372868] (-) TimerEvent: {}
+[17.473470] (-) TimerEvent: {}
+[17.574186] (-) TimerEvent: {}
+[17.675003] (-) TimerEvent: {}
+[17.775787] (-) TimerEvent: {}
+[17.876390] (-) TimerEvent: {}
+[17.977046] (-) TimerEvent: {}
+[18.007857] (target_mapper) StdoutLine: {'line': b'[100%] Built target target_mapper_component\n'}
+[18.016341] (target_mapper) CommandEnded: {'returncode': 0}
+[18.017489] (target_mapper) JobProgress: {'identifier': 'target_mapper', 'progress': 'install'}
+[18.023522] (target_mapper) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--install', '/home/sho/ROS2_camera_NWS/build/target_mapper'], 'cwd': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '3030', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2986,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2986', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/124fe4d0_1cb0_4fd9_b587_d987555a9d83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KJIR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/target_mapper', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy'}), 'shell': False}
+[18.027111] (target_mapper) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.027566] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/lib/target_mapper/mapper_node\n'}
+[18.027808] (target_mapper) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/target_mapper/lib/target_mapper/mapper_node" to ""\n'}
+[18.027980] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/lib/libtarget_mapper_component.so\n'}
+[18.031127] (target_mapper) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/target_mapper/lib/libtarget_mapper_component.so" to ""\n'}
+[18.031455] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include\n'}
+[18.031608] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper\n'}
+[18.031706] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper/ray_plane.hpp\n'}
+[18.031814] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper/static_map.hpp\n'}
+[18.031946] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/config\n'}
+[18.032044] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/config/mapper.yaml\n'}
+[18.032140] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/package_run_dependencies/target_mapper\n'}
+[18.032232] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/parent_prefix_path/target_mapper\n'}
+[18.032451] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/ament_prefix_path.sh\n'}
+[18.032680] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/ament_prefix_path.dsv\n'}
+[18.032798] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/path.sh\n'}
+[18.032897] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/path.dsv\n'}
+[18.032995] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.bash\n'}
+[18.033083] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.sh\n'}
+[18.033177] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.zsh\n'}
+[18.033266] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.dsv\n'}
+[18.033354] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/package.dsv\n'}
+[18.033440] (target_mapper) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/packages/target_mapper\n'}
+[18.033529] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/rclcpp_components/target_mapper\n'}
+[18.033763] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/cmake/target_mapperConfig.cmake\n'}
+[18.033920] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/cmake/target_mapperConfig-version.cmake\n'}
+[18.034031] (target_mapper) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/package.xml\n'}
+[18.034890] (target_mapper) CommandEnded: {'returncode': 0}
+[18.062375] (target_mapper) JobEnded: {'identifier': 'target_mapper', 'rc': 0}
+[18.063693] (-) EventReactorShutdown: {}

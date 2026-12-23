@@ -1,0 +1,22 @@
+/**:
+  ros__parameters:
+    enable_color: false
+    enable_infra1: true
+    enable_infra2: false
+    enable_depth: true
+    enable_rgbd: false
+    enable_sync: true
+    align_depth.enable: false
+    enable_gyro: false
+    enable_accel: false
+    global_time_enabled: true
+    depth_module.infra_profile: "424x240x60"
+    depth_module.depth_profile: "424x240x60"
+    depth_module.infra1_format: "Y8"
+    depth_module.emitter_enabled: 1
+    # 走行時のブラー対策をする場合は以下を有効化（単位: us）:
+    # depth_module.enable_auto_exposure: false
+    # depth_module.exposure: 3000
+    pointcloud.enable: false
+    publish_tf: true
+    initial_reset: true

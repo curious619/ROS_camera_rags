@@ -1,0 +1,848 @@
+[0.000000] (-) TimerEvent: {}
+[0.000534] (-) JobUnselected: {'identifier': 'arm_planner'}
+[0.000598] (-) JobUnselected: {'identifier': 'ball_perception'}
+[0.000660] (-) JobUnselected: {'identifier': 'mcu_bridge'}
+[0.000683] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000703] (-) JobUnselected: {'identifier': 'target_mapper'}
+[0.000728] (robot_msgs) JobQueued: {'identifier': 'robot_msgs', 'dependencies': OrderedDict()}
+[0.000758] (robot_msgs) JobStarted: {'identifier': 'robot_msgs'}
+[0.097321] (-) TimerEvent: {}
+[0.197917] (-) TimerEvent: {}
+[0.298428] (-) TimerEvent: {}
+[0.399077] (-) TimerEvent: {}
+[0.499557] (-) TimerEvent: {}
+[0.554982] (robot_msgs) JobProgress: {'identifier': 'robot_msgs', 'progress': 'cmake'}
+[0.599820] (-) TimerEvent: {}
+[0.609585] (robot_msgs) JobProgress: {'identifier': 'robot_msgs', 'progress': 'build'}
+[0.610112] (robot_msgs) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--build', '/home/sho/ROS2_camera_NWS/build/robot_msgs', '--', '-j8', '-l8'], 'cwd': '/home/sho/ROS2_camera_NWS/build/robot_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS/src/robot_msgs', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '2998', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2964,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2964', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/2d0c9c69_c5c0_4d46_8300_f71091894574', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.Z0MR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/robot_msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.699959] (-) TimerEvent: {}
+[0.800557] (-) TimerEvent: {}
+[0.901157] (-) TimerEvent: {}
+[1.001758] (-) TimerEvent: {}
+[1.102257] (-) TimerEvent: {}
+[1.202862] (-) TimerEvent: {}
+[1.303373] (-) TimerEvent: {}
+[1.403859] (-) TimerEvent: {}
+[1.504378] (-) TimerEvent: {}
+[1.604971] (-) TimerEvent: {}
+[1.705501] (-) TimerEvent: {}
+[1.806103] (-) TimerEvent: {}
+[1.906603] (-) TimerEvent: {}
+[2.007112] (-) TimerEvent: {}
+[2.107633] (-) TimerEvent: {}
+[2.208213] (-) TimerEvent: {}
+[2.308718] (-) TimerEvent: {}
+[2.409302] (-) TimerEvent: {}
+[2.509906] (-) TimerEvent: {}
+[2.610444] (-) TimerEvent: {}
+[2.711052] (-) TimerEvent: {}
+[2.811551] (-) TimerEvent: {}
+[2.912141] (-) TimerEvent: {}
+[3.012644] (-) TimerEvent: {}
+[3.113246] (-) TimerEvent: {}
+[3.213746] (-) TimerEvent: {}
+[3.314321] (-) TimerEvent: {}
+[3.414923] (-) TimerEvent: {}
+[3.515455] (-) TimerEvent: {}
+[3.615954] (-) TimerEvent: {}
+[3.716482] (-) TimerEvent: {}
+[3.817084] (-) TimerEvent: {}
+[3.917667] (-) TimerEvent: {}
+[4.018272] (-) TimerEvent: {}
+[4.118771] (-) TimerEvent: {}
+[4.219262] (-) TimerEvent: {}
+[4.260771] (robot_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[4.319420] (-) TimerEvent: {}
+[4.419908] (-) TimerEvent: {}
+[4.520404] (-) TimerEvent: {}
+[4.620904] (-) TimerEvent: {}
+[4.721433] (-) TimerEvent: {}
+[4.822018] (-) TimerEvent: {}
+[4.922512] (-) TimerEvent: {}
+[5.022964] (-) TimerEvent: {}
+[5.123610] (-) TimerEvent: {}
+[5.224422] (-) TimerEvent: {}
+[5.325306] (-) TimerEvent: {}
+[5.426047] (-) TimerEvent: {}
+[5.526798] (-) TimerEvent: {}
+[5.627547] (-) TimerEvent: {}
+[5.728401] (-) TimerEvent: {}
+[5.830218] (-) TimerEvent: {}
+[5.930871] (-) TimerEvent: {}
+[6.031558] (-) TimerEvent: {}
+[6.132260] (-) TimerEvent: {}
+[6.232908] (-) TimerEvent: {}
+[6.333623] (-) TimerEvent: {}
+[6.434331] (-) TimerEvent: {}
+[6.535047] (-) TimerEvent: {}
+[6.635677] (-) TimerEvent: {}
+[6.736209] (-) TimerEvent: {}
+[6.836881] (-) TimerEvent: {}
+[6.937583] (-) TimerEvent: {}
+[7.038427] (-) TimerEvent: {}
+[7.139289] (-) TimerEvent: {}
+[7.240151] (-) TimerEvent: {}
+[7.340884] (-) TimerEvent: {}
+[7.441601] (-) TimerEvent: {}
+[7.542453] (-) TimerEvent: {}
+[7.555911] (robot_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[7.642708] (-) TimerEvent: {}
+[7.743439] (-) TimerEvent: {}
+[7.844088] (-) TimerEvent: {}
+[7.867230] (robot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.944457] (-) TimerEvent: {}
+[8.045327] (-) TimerEvent: {}
+[8.146080] (-) TimerEvent: {}
+[8.246848] (-) TimerEvent: {}
+[8.347602] (-) TimerEvent: {}
+[8.448349] (-) TimerEvent: {}
+[8.549001] (-) TimerEvent: {}
+[8.649680] (-) TimerEvent: {}
+[8.750424] (-) TimerEvent: {}
+[8.851186] (-) TimerEvent: {}
+[8.951943] (-) TimerEvent: {}
+[9.052753] (-) TimerEvent: {}
+[9.153486] (-) TimerEvent: {}
+[9.254324] (-) TimerEvent: {}
+[9.341270] (robot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.354563] (-) TimerEvent: {}
+[9.455414] (-) TimerEvent: {}
+[9.556211] (-) TimerEvent: {}
+[9.656976] (-) TimerEvent: {}
+[9.757692] (-) TimerEvent: {}
+[9.858459] (-) TimerEvent: {}
+[9.959187] (-) TimerEvent: {}
+[10.059906] (-) TimerEvent: {}
+[10.160661] (-) TimerEvent: {}
+[10.261457] (-) TimerEvent: {}
+[10.311635] (robot_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[10.361711] (-) TimerEvent: {}
+[10.462481] (-) TimerEvent: {}
+[10.504528] (robot_msgs) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[10.562824] (-) TimerEvent: {}
+[10.663533] (-) TimerEvent: {}
+[10.764208] (-) TimerEvent: {}
+[10.864887] (-) TimerEvent: {}
+[10.965549] (-) TimerEvent: {}
+[11.066272] (-) TimerEvent: {}
+[11.166986] (-) TimerEvent: {}
+[11.266269] (robot_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[11.267036] (-) TimerEvent: {}
+[11.367411] (-) TimerEvent: {}
+[11.467905] (-) TimerEvent: {}
+[11.568397] (-) TimerEvent: {}
+[11.668862] (-) TimerEvent: {}
+[11.769343] (-) TimerEvent: {}
+[11.869728] (-) TimerEvent: {}
+[11.970137] (-) TimerEvent: {}
+[12.070629] (-) TimerEvent: {}
+[12.171094] (-) TimerEvent: {}
+[12.271661] (-) TimerEvent: {}
+[12.372280] (-) TimerEvent: {}
+[12.472938] (-) TimerEvent: {}
+[12.573473] (-) TimerEvent: {}
+[12.674208] (-) TimerEvent: {}
+[12.774835] (-) TimerEvent: {}
+[12.875491] (-) TimerEvent: {}
+[12.976106] (-) TimerEvent: {}
+[13.076762] (-) TimerEvent: {}
+[13.170173] (robot_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[13.176964] (-) TimerEvent: {}
+[13.277646] (-) TimerEvent: {}
+[13.378452] (-) TimerEvent: {}
+[13.479176] (-) TimerEvent: {}
+[13.579844] (-) TimerEvent: {}
+[13.680408] (-) TimerEvent: {}
+[13.781014] (-) TimerEvent: {}
+[13.881587] (-) TimerEvent: {}
+[13.982167] (-) TimerEvent: {}
+[14.082759] (-) TimerEvent: {}
+[14.183415] (-) TimerEvent: {}
+[14.284142] (-) TimerEvent: {}
+[14.384904] (-) TimerEvent: {}
+[14.485486] (-) TimerEvent: {}
+[14.496036] (robot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[14.585694] (-) TimerEvent: {}
+[14.686139] (-) TimerEvent: {}
+[14.786561] (-) TimerEvent: {}
+[14.887130] (-) TimerEvent: {}
+[14.987596] (-) TimerEvent: {}
+[15.088174] (-) TimerEvent: {}
+[15.188706] (-) TimerEvent: {}
+[15.289291] (-) TimerEvent: {}
+[15.389749] (-) TimerEvent: {}
+[15.490249] (-) TimerEvent: {}
+[15.590727] (-) TimerEvent: {}
+[15.691226] (-) TimerEvent: {}
+[15.791743] (-) TimerEvent: {}
+[15.847479] (robot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.892108] (-) TimerEvent: {}
+[15.947797] (robot_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[15.992363] (-) TimerEvent: {}
+[16.092978] (-) TimerEvent: {}
+[16.193649] (-) TimerEvent: {}
+[16.218885] (robot_msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[16.293891] (-) TimerEvent: {}
+[16.394515] (-) TimerEvent: {}
+[16.495179] (-) TimerEvent: {}
+[16.595794] (-) TimerEvent: {}
+[16.696513] (-) TimerEvent: {}
+[16.797156] (-) TimerEvent: {}
+[16.897689] (-) TimerEvent: {}
+[16.998197] (-) TimerEvent: {}
+[17.098819] (-) TimerEvent: {}
+[17.199540] (-) TimerEvent: {}
+[17.300267] (-) TimerEvent: {}
+[17.400898] (-) TimerEvent: {}
+[17.501563] (-) TimerEvent: {}
+[17.602218] (-) TimerEvent: {}
+[17.702906] (-) TimerEvent: {}
+[17.803537] (-) TimerEvent: {}
+[17.904210] (-) TimerEvent: {}
+[18.004799] (-) TimerEvent: {}
+[18.105369] (-) TimerEvent: {}
+[18.205789] (-) TimerEvent: {}
+[18.306341] (-) TimerEvent: {}
+[18.406910] (-) TimerEvent: {}
+[18.507486] (-) TimerEvent: {}
+[18.607940] (-) TimerEvent: {}
+[18.708409] (-) TimerEvent: {}
+[18.808851] (-) TimerEvent: {}
+[18.909344] (-) TimerEvent: {}
+[19.011249] (-) TimerEvent: {}
+[19.049157] (robot_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[19.111494] (-) TimerEvent: {}
+[19.212234] (-) TimerEvent: {}
+[19.312928] (-) TimerEvent: {}
+[19.413627] (-) TimerEvent: {}
+[19.447829] (robot_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[19.474983] (robot_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[19.513900] (-) TimerEvent: {}
+[19.614545] (-) TimerEvent: {}
+[19.715260] (-) TimerEvent: {}
+[19.815990] (-) TimerEvent: {}
+[19.916634] (-) TimerEvent: {}
+[20.017395] (-) TimerEvent: {}
+[20.118206] (-) TimerEvent: {}
+[20.218874] (-) TimerEvent: {}
+[20.319572] (-) TimerEvent: {}
+[20.420266] (-) TimerEvent: {}
+[20.520971] (-) TimerEvent: {}
+[20.541108] (robot_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[20.581581] (robot_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.615609] (robot_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[20.621060] (-) TimerEvent: {}
+[20.721466] (-) TimerEvent: {}
+[20.751441] (robot_msgs) StdoutLine: {'line': b'-- Configuring done (17.2s)\n'}
+[20.821633] (-) TimerEvent: {}
+[20.922163] (-) TimerEvent: {}
+[21.022664] (-) TimerEvent: {}
+[21.123166] (-) TimerEvent: {}
+[21.223691] (-) TimerEvent: {}
+[21.262763] (robot_msgs) StdoutLine: {'line': b'-- Generating done (0.4s)\n'}
+[21.281226] (robot_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/sho/ROS2_camera_NWS/build/robot_msgs\n'}
+[21.312691] (robot_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[21.315989] (robot_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[21.316451] (robot_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_robot_msgs\n'}
+[21.323862] (-) TimerEvent: {}
+[21.424303] (-) TimerEvent: {}
+[21.524683] (-) TimerEvent: {}
+[21.625323] (-) TimerEvent: {}
+[21.726066] (-) TimerEvent: {}
+[21.826725] (-) TimerEvent: {}
+[21.927309] (-) TimerEvent: {}
+[22.028177] (-) TimerEvent: {}
+[22.128998] (-) TimerEvent: {}
+[22.200259] (robot_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[22.229264] (-) TimerEvent: {}
+[22.229786] (robot_msgs) StdoutLine: {'line': b'creating robot_msgs.egg-info\n'}
+[22.230146] (robot_msgs) StdoutLine: {'line': b'writing robot_msgs.egg-info/PKG-INFO\n'}
+[22.230519] (robot_msgs) StdoutLine: {'line': b'writing dependency_links to robot_msgs.egg-info/dependency_links.txt\n'}
+[22.230762] (robot_msgs) StdoutLine: {'line': b'writing top-level names to robot_msgs.egg-info/top_level.txt\n'}
+[22.230890] (robot_msgs) StdoutLine: {'line': b"writing manifest file 'robot_msgs.egg-info/SOURCES.txt'\n"}
+[22.329559] (-) TimerEvent: {}
+[22.412260] (robot_msgs) StdoutLine: {'line': b"reading manifest file 'robot_msgs.egg-info/SOURCES.txt'\n"}
+[22.413659] (robot_msgs) StdoutLine: {'line': b"writing manifest file 'robot_msgs.egg-info/SOURCES.txt'\n"}
+[22.429637] (-) TimerEvent: {}
+[22.466174] (robot_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_robot_msgs_egg\n'}
+[22.529901] (-) TimerEvent: {}
+[22.600044] (robot_msgs) StdoutLine: {'line': b'[  2%] Built target robot_msgs__rosidl_generator_type_description\n'}
+[22.608456] (robot_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[22.617087] (robot_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[22.630176] (-) TimerEvent: {}
+[22.689214] (robot_msgs) StdoutLine: {'line': b'[  5%] Built target robot_msgs__rs\n'}
+[22.730333] (-) TimerEvent: {}
+[22.830911] (-) TimerEvent: {}
+[22.931508] (-) TimerEvent: {}
+[23.032097] (-) TimerEvent: {}
+[23.111589] (robot_msgs) StdoutLine: {'line': b'[  5%] Built target robot_msgs__cpp\n'}
+[23.132296] (-) TimerEvent: {}
+[23.232782] (-) TimerEvent: {}
+[23.247236] (robot_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d__functions.c.o\x1b[0m\n'}
+[23.247487] (robot_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d__type_support.c.o\x1b[0m\n'}
+[23.249157] (robot_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d__description.c.o\x1b[0m\n'}
+[23.249307] (robot_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d_array__description.c.o\x1b[0m\n'}
+[23.249387] (robot_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d_array__functions.c.o\x1b[0m\n'}
+[23.250180] (robot_msgs) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object__description.c.o\x1b[0m\n'}
+[23.250383] (robot_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/detection2_d_array__type_support.c.o\x1b[0m\n'}
+[23.250648] (robot_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object__functions.c.o\x1b[0m\n'}
+[23.333085] (-) TimerEvent: {}
+[23.433682] (-) TimerEvent: {}
+[23.534339] (-) TimerEvent: {}
+[23.635046] (-) TimerEvent: {}
+[23.735638] (-) TimerEvent: {}
+[23.836236] (-) TimerEvent: {}
+[23.936870] (-) TimerEvent: {}
+[24.037554] (-) TimerEvent: {}
+[24.138385] (-) TimerEvent: {}
+[24.239054] (-) TimerEvent: {}
+[24.339816] (-) TimerEvent: {}
+[24.440574] (-) TimerEvent: {}
+[24.541353] (-) TimerEvent: {}
+[24.642217] (-) TimerEvent: {}
+[24.743276] (-) TimerEvent: {}
+[24.844169] (-) TimerEvent: {}
+[24.944956] (-) TimerEvent: {}
+[25.046059] (-) TimerEvent: {}
+[25.146872] (-) TimerEvent: {}
+[25.247608] (-) TimerEvent: {}
+[25.261053] (robot_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object__type_support.c.o\x1b[0m\n'}
+[25.261398] (robot_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object_array__description.c.o\x1b[0m\n'}
+[25.261710] (robot_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object_array__functions.c.o\x1b[0m\n'}
+[25.267444] (robot_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/target_object_array__type_support.c.o\x1b[0m\n'}
+[25.339351] (robot_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/arm_command__description.c.o\x1b[0m\n'}
+[25.347694] (-) TimerEvent: {}
+[25.377851] (robot_msgs) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/arm_command__functions.c.o\x1b[0m\n'}
+[25.415139] (robot_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/arm_command__type_support.c.o\x1b[0m\n'}
+[25.447895] (-) TimerEvent: {}
+[25.497742] (robot_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32m\x1b[1mLinking C shared library librobot_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[25.548170] (-) TimerEvent: {}
+[25.648675] (-) TimerEvent: {}
+[25.749273] (-) TimerEvent: {}
+[25.849770] (-) TimerEvent: {}
+[25.950240] (-) TimerEvent: {}
+[26.050734] (-) TimerEvent: {}
+[26.151355] (-) TimerEvent: {}
+[26.251790] (-) TimerEvent: {}
+[26.352262] (-) TimerEvent: {}
+[26.452764] (-) TimerEvent: {}
+[26.553349] (-) TimerEvent: {}
+[26.632796] (robot_msgs) StdoutLine: {'line': b'[ 26%] Built target robot_msgs__rosidl_generator_c\n'}
+[26.639703] (robot_msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[26.640059] (robot_msgs) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[26.641787] (robot_msgs) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[26.642055] (robot_msgs) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[26.642353] (robot_msgs) StdoutLine: {'line': b'[ 33%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[26.643981] (robot_msgs) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[26.653534] (-) TimerEvent: {}
+[26.754184] (-) TimerEvent: {}
+[26.854843] (-) TimerEvent: {}
+[26.955330] (-) TimerEvent: {}
+[27.055701] (-) TimerEvent: {}
+[27.156168] (-) TimerEvent: {}
+[27.256515] (-) TimerEvent: {}
+[27.275566] (robot_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/detection2_d__type_support.c.o\x1b[0m\n'}
+[27.275886] (robot_msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/target_object__type_support.c.o\x1b[0m\n'}
+[27.276029] (robot_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/detection2_d_array__type_support.c.o\x1b[0m\n'}
+[27.353428] (robot_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/detection2_d__type_support.cpp.o\x1b[0m\n'}
+[27.356669] (-) TimerEvent: {}
+[27.457070] (-) TimerEvent: {}
+[27.470439] (robot_msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/detection2_d__type_support.cpp.o\x1b[0m\n'}
+[27.557283] (-) TimerEvent: {}
+[27.657843] (-) TimerEvent: {}
+[27.658579] (robot_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/detection2_d__type_support.cpp.o\x1b[0m\n'}
+[27.708868] (robot_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/detection2_d__type_support_c.cpp.o\x1b[0m\n'}
+[27.712862] (robot_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/detection2_d__type_support.cpp.o\x1b[0m\n'}
+[27.758093] (-) TimerEvent: {}
+[27.858618] (-) TimerEvent: {}
+[27.959215] (-) TimerEvent: {}
+[28.059729] (-) TimerEvent: {}
+[28.118108] (robot_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/target_object_array__type_support.c.o\x1b[0m\n'}
+[28.159906] (-) TimerEvent: {}
+[28.260414] (-) TimerEvent: {}
+[28.360996] (-) TimerEvent: {}
+[28.461510] (-) TimerEvent: {}
+[28.562092] (-) TimerEvent: {}
+[28.593896] (robot_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/arm_command__type_support.c.o\x1b[0m\n'}
+[28.603512] (robot_msgs) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/detection2_d_array__type_support.cpp.o\x1b[0m\n'}
+[28.627998] (robot_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/target_object__type_support.cpp.o\x1b[0m\n'}
+[28.662352] (-) TimerEvent: {}
+[28.703797] (robot_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking C shared library librobot_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[28.762621] (-) TimerEvent: {}
+[28.863316] (-) TimerEvent: {}
+[28.964140] (-) TimerEvent: {}
+[29.064732] (-) TimerEvent: {}
+[29.197328] (-) TimerEvent: {}
+[29.297965] (-) TimerEvent: {}
+[29.398597] (-) TimerEvent: {}
+[29.499336] (-) TimerEvent: {}
+[29.600083] (-) TimerEvent: {}
+[29.700779] (-) TimerEvent: {}
+[29.801622] (-) TimerEvent: {}
+[29.902332] (-) TimerEvent: {}
+[29.958221] (robot_msgs) StdoutLine: {'line': b'[ 52%] Built target robot_msgs__rosidl_typesupport_introspection_c\n'}
+[29.964733] (robot_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/detection2_d_array__type_support.cpp.o\x1b[0m\n'}
+[30.002555] (-) TimerEvent: {}
+[30.103304] (-) TimerEvent: {}
+[30.204023] (-) TimerEvent: {}
+[30.304614] (-) TimerEvent: {}
+[30.405205] (-) TimerEvent: {}
+[30.505715] (-) TimerEvent: {}
+[30.606228] (-) TimerEvent: {}
+[30.706714] (-) TimerEvent: {}
+[30.807295] (-) TimerEvent: {}
+[30.907797] (-) TimerEvent: {}
+[31.008339] (-) TimerEvent: {}
+[31.108952] (-) TimerEvent: {}
+[31.209477] (-) TimerEvent: {}
+[31.310081] (-) TimerEvent: {}
+[31.410604] (-) TimerEvent: {}
+[31.511201] (-) TimerEvent: {}
+[31.611688] (-) TimerEvent: {}
+[31.712286] (-) TimerEvent: {}
+[31.812775] (-) TimerEvent: {}
+[31.913255] (-) TimerEvent: {}
+[32.013781] (-) TimerEvent: {}
+[32.114349] (-) TimerEvent: {}
+[32.214977] (-) TimerEvent: {}
+[32.275469] (robot_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/detection2_d_array__type_support.cpp.o\x1b[0m\n'}
+[32.315240] (-) TimerEvent: {}
+[32.415837] (-) TimerEvent: {}
+[32.516372] (-) TimerEvent: {}
+[32.537469] (robot_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/target_object__type_support.cpp.o\x1b[0m\n'}
+[32.616543] (-) TimerEvent: {}
+[32.629710] (robot_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/target_object_array__type_support.cpp.o\x1b[0m\n'}
+[32.716692] (-) TimerEvent: {}
+[32.791005] (robot_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/arm_command__type_support.cpp.o\x1b[0m\n'}
+[32.816822] (-) TimerEvent: {}
+[32.885196] (robot_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[32.917077] (-) TimerEvent: {}
+[33.017601] (-) TimerEvent: {}
+[33.118204] (-) TimerEvent: {}
+[33.218719] (-) TimerEvent: {}
+[33.319232] (-) TimerEvent: {}
+[33.419724] (-) TimerEvent: {}
+[33.520323] (-) TimerEvent: {}
+[33.620933] (-) TimerEvent: {}
+[33.721465] (-) TimerEvent: {}
+[33.822068] (-) TimerEvent: {}
+[33.922603] (-) TimerEvent: {}
+[34.023207] (-) TimerEvent: {}
+[34.123735] (-) TimerEvent: {}
+[34.224297] (-) TimerEvent: {}
+[34.324806] (-) TimerEvent: {}
+[34.425344] (-) TimerEvent: {}
+[34.480094] (robot_msgs) StdoutLine: {'line': b'[ 60%] Built target robot_msgs__rosidl_typesupport_c\n'}
+[34.487081] (robot_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/target_object_array__type_support.cpp.o\x1b[0m\n'}
+[34.525493] (-) TimerEvent: {}
+[34.626092] (-) TimerEvent: {}
+[34.726605] (-) TimerEvent: {}
+[34.827226] (-) TimerEvent: {}
+[34.927805] (-) TimerEvent: {}
+[35.028326] (-) TimerEvent: {}
+[35.128838] (-) TimerEvent: {}
+[35.229335] (-) TimerEvent: {}
+[35.329949] (-) TimerEvent: {}
+[35.430512] (-) TimerEvent: {}
+[35.531230] (-) TimerEvent: {}
+[35.631855] (-) TimerEvent: {}
+[35.732565] (-) TimerEvent: {}
+[35.833327] (-) TimerEvent: {}
+[35.934030] (-) TimerEvent: {}
+[36.034763] (-) TimerEvent: {}
+[36.135486] (-) TimerEvent: {}
+[36.236147] (-) TimerEvent: {}
+[36.336814] (-) TimerEvent: {}
+[36.437268] (-) TimerEvent: {}
+[36.537652] (-) TimerEvent: {}
+[36.638143] (-) TimerEvent: {}
+[36.738639] (-) TimerEvent: {}
+[36.839454] (-) TimerEvent: {}
+[36.892614] (robot_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/detection2_d_array__type_support.cpp.o\x1b[0m\n'}
+[36.939611] (-) TimerEvent: {}
+[36.970614] (robot_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/arm_command__type_support.cpp.o\x1b[0m\n'}
+[37.017971] (robot_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/target_object__type_support.cpp.o\x1b[0m\n'}
+[37.039772] (-) TimerEvent: {}
+[37.140231] (-) TimerEvent: {}
+[37.240564] (-) TimerEvent: {}
+[37.298799] (robot_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/target_object__type_support.cpp.o\x1b[0m\n'}
+[37.340732] (-) TimerEvent: {}
+[37.385483] (robot_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/target_object_array__type_support.cpp.o\x1b[0m\n'}
+[37.440918] (-) TimerEvent: {}
+[37.518619] (robot_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/detection2_d_array__type_support_c.cpp.o\x1b[0m\n'}
+[37.541042] (-) TimerEvent: {}
+[37.567588] (robot_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[37.641280] (-) TimerEvent: {}
+[37.681294] (robot_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/arm_command__type_support.cpp.o\x1b[0m\n'}
+[37.709920] (robot_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/target_object__type_support_c.cpp.o\x1b[0m\n'}
+[37.741444] (-) TimerEvent: {}
+[37.842004] (-) TimerEvent: {}
+[37.942451] (-) TimerEvent: {}
+[38.022275] (robot_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[38.042640] (-) TimerEvent: {}
+[38.143046] (-) TimerEvent: {}
+[38.151761] (robot_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/target_object_array__type_support.cpp.o\x1b[0m\n'}
+[38.235332] (robot_msgs) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/arm_command__type_support.cpp.o\x1b[0m\n'}
+[38.243299] (-) TimerEvent: {}
+[38.250048] (robot_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/target_object_array__type_support_c.cpp.o\x1b[0m\n'}
+[38.327434] (robot_msgs) StdoutLine: {'line': b'[ 78%] Built target robot_msgs__rosidl_typesupport_introspection_cpp\n'}
+[38.330501] (robot_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/arm_command__type_support_c.cpp.o\x1b[0m\n'}
+[38.343400] (-) TimerEvent: {}
+[38.443811] (-) TimerEvent: {}
+[38.544210] (-) TimerEvent: {}
+[38.577507] (robot_msgs) StdoutLine: {'line': b'[ 80%] Built target robot_msgs__rosidl_typesupport_cpp\n'}
+[38.607385] (robot_msgs) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[38.644330] (-) TimerEvent: {}
+[38.683835] (robot_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[38.744578] (-) TimerEvent: {}
+[38.845272] (-) TimerEvent: {}
+[38.946013] (-) TimerEvent: {}
+[39.046735] (-) TimerEvent: {}
+[39.147391] (-) TimerEvent: {}
+[39.248021] (-) TimerEvent: {}
+[39.348714] (-) TimerEvent: {}
+[39.449843] (-) TimerEvent: {}
+[39.550595] (-) TimerEvent: {}
+[39.629630] (robot_msgs) StdoutLine: {'line': b'[ 82%] Built target robot_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[39.630728] (robot_msgs) StdoutLine: {'line': b'[ 82%] Built target robot_msgs__rosidl_typesupport_fastrtps_c\n'}
+[39.648733] (robot_msgs) StdoutLine: {'line': b'[ 82%] Built target robot_msgs\n'}
+[39.650851] (-) TimerEvent: {}
+[39.666929] (robot_msgs) StdoutLine: {'line': b'[ 84%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[39.751156] (-) TimerEvent: {}
+[39.851703] (-) TimerEvent: {}
+[39.952280] (-) TimerEvent: {}
+[40.052915] (-) TimerEvent: {}
+[40.153590] (-) TimerEvent: {}
+[40.254213] (-) TimerEvent: {}
+[40.354684] (-) TimerEvent: {}
+[40.455432] (-) TimerEvent: {}
+[40.556246] (-) TimerEvent: {}
+[40.656932] (-) TimerEvent: {}
+[40.757567] (-) TimerEvent: {}
+[40.858347] (-) TimerEvent: {}
+[40.959204] (-) TimerEvent: {}
+[41.059934] (-) TimerEvent: {}
+[41.069346] (robot_msgs) StdoutLine: {'line': b'[ 84%] Built target robot_msgs__py\n'}
+[41.085276] (robot_msgs) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_detection2_d_array_s.c.o\x1b[0m\n'}
+[41.086428] (robot_msgs) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_detection2_d_s.c.o\x1b[0m\n'}
+[41.086916] (robot_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_target_object_array_s.c.o\x1b[0m\n'}
+[41.087181] (robot_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_target_object_s.c.o\x1b[0m\n'}
+[41.087380] (robot_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_arm_command_s.c.o\x1b[0m\n'}
+[41.160312] (-) TimerEvent: {}
+[41.261062] (-) TimerEvent: {}
+[41.361719] (-) TimerEvent: {}
+[41.462471] (-) TimerEvent: {}
+[41.563235] (-) TimerEvent: {}
+[41.663904] (-) TimerEvent: {}
+[41.764651] (-) TimerEvent: {}
+[41.865390] (-) TimerEvent: {}
+[41.966095] (-) TimerEvent: {}
+[42.066776] (-) TimerEvent: {}
+[42.167479] (-) TimerEvent: {}
+[42.268204] (-) TimerEvent: {}
+[42.368715] (-) TimerEvent: {}
+[42.469322] (-) TimerEvent: {}
+[42.569921] (-) TimerEvent: {}
+[42.670455] (-) TimerEvent: {}
+[42.770961] (-) TimerEvent: {}
+[42.871487] (-) TimerEvent: {}
+[42.972024] (-) TimerEvent: {}
+[43.072533] (-) TimerEvent: {}
+[43.173019] (-) TimerEvent: {}
+[43.273543] (-) TimerEvent: {}
+[43.374041] (-) TimerEvent: {}
+[43.474548] (-) TimerEvent: {}
+[43.575148] (-) TimerEvent: {}
+[43.675667] (-) TimerEvent: {}
+[43.776265] (-) TimerEvent: {}
+[43.876760] (-) TimerEvent: {}
+[43.977336] (-) TimerEvent: {}
+[44.077928] (-) TimerEvent: {}
+[44.178522] (-) TimerEvent: {}
+[44.279112] (-) TimerEvent: {}
+[44.379656] (-) TimerEvent: {}
+[44.480236] (-) TimerEvent: {}
+[44.580729] (-) TimerEvent: {}
+[44.681424] (-) TimerEvent: {}
+[44.781915] (-) TimerEvent: {}
+[44.882418] (-) TimerEvent: {}
+[44.983000] (-) TimerEvent: {}
+[45.083512] (-) TimerEvent: {}
+[45.184078] (-) TimerEvent: {}
+[45.284700] (-) TimerEvent: {}
+[45.385471] (-) TimerEvent: {}
+[45.486172] (-) TimerEvent: {}
+[45.586778] (-) TimerEvent: {}
+[45.687214] (-) TimerEvent: {}
+[45.704430] (robot_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library librobot_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[45.787386] (-) TimerEvent: {}
+[45.887883] (-) TimerEvent: {}
+[45.988379] (-) TimerEvent: {}
+[46.088967] (-) TimerEvent: {}
+[46.120445] (robot_msgs) StdoutLine: {'line': b'[ 92%] Built target robot_msgs__rosidl_generator_py\n'}
+[46.135132] (robot_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[46.135560] (robot_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[46.136292] (robot_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[46.189199] (-) TimerEvent: {}
+[46.254498] (robot_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[46.283303] (robot_msgs) StdoutLine: {'line': b'[ 97%] Built target robot_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[46.289275] (-) TimerEvent: {}
+[46.334545] (robot_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[46.362755] (robot_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[46.369647] (robot_msgs) StdoutLine: {'line': b'[100%] Built target robot_msgs_s__rosidl_typesupport_c\n'}
+[46.389438] (-) TimerEvent: {}
+[46.401970] (robot_msgs) StdoutLine: {'line': b'[100%] Built target robot_msgs_s__rosidl_typesupport_introspection_c\n'}
+[46.428723] (robot_msgs) CommandEnded: {'returncode': 0}
+[46.430257] (robot_msgs) JobProgress: {'identifier': 'robot_msgs', 'progress': 'install'}
+[46.434821] (robot_msgs) Command: {'cmd': ['/opt/st/stm32cubeclt/CMake/bin/cmake', '--install', '/home/sho/ROS2_camera_NWS/build/robot_msgs'], 'cwd': '/home/sho/ROS2_camera_NWS/build/robot_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'ja:en', 'USER': 'sho', 'LC_TIME': 'ar_EG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'STM32CubeMX_PATH': '/home/sho/STM32CubeMX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sho', 'OLDPWD': '/home/sho/ROS2_camera_NWS/src/robot_msgs', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_EG.UTF-8', 'SYSTEMD_EXEC_PID': '2998', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sho', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sho', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLANG_GCC_CMSIS_COMPILER': '/opt/st/stm32cubeclt/st-arm-clang', 'PATH': '/opt/ros/jazzy/bin:/home/sho/.local/bin:/opt/st/stm32cubeclt:/opt/st/stm32cubeclt/STM32CubeProgrammer/bin:/opt/st/stm32cubeclt/STLink-gdb-server/bin:/opt/st/stm32cubeclt/CMake/bin:/opt/st/stm32cubeclt/Ninja/bin:/opt/st/stm32cubeclt/st-arm-clang/bin:/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sho/.lmstudio/bin:/home/sho/.lmstudio/bin', 'SESSION_MANAGER': 'local/sho-ThinkPad-E14-Gen-7:@/tmp/.ICE-unix/2964,unix/sho-ThinkPad-E14-Gen-7:/tmp/.ICE-unix/2964', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_EG.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/2d0c9c69_c5c0_4d46_8300_f71091894574', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_EG.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.Z0MR03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.117', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_EG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_EG.UTF-8', 'LC_IDENTIFICATION': 'ar_EG.UTF-8', 'GCC_TOOLCHAIN_ROOT': '/opt/st/stm32cubeclt/GNU-tools-for-STM32/bin', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sho/ROS2_camera_NWS/build/robot_msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'ar_EG.UTF-8', 'LC_PAPER': 'ar_EG.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[46.440841] (robot_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[46.441303] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/rosidl_interfaces/robot_msgs\n'}
+[46.441668] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.json\n'}
+[46.441842] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.json\n'}
+[46.442004] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.json\n'}
+[46.442158] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.json\n'}
+[46.442314] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.json\n'}
+[46.442460] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.442581] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.442739] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.442881] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__description.c\n'}
+[46.443011] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__description.c\n'}
+[46.443159] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__functions.c\n'}
+[46.443277] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__functions.h\n'}
+[46.443413] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__functions.c\n'}
+[46.443542] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.h\n'}
+[46.443687] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__description.c\n'}
+[46.443822] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.c\n'}
+[46.443948] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__functions.c\n'}
+[46.444077] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.c\n'}
+[46.444203] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.h\n'}
+[46.444325] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__functions.h\n'}
+[46.444444] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__description.c\n'}
+[46.444564] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__functions.h\n'}
+[46.444703] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.c\n'}
+[46.444836] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.c\n'}
+[46.444960] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__struct.h\n'}
+[46.445079] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__functions.c\n'}
+[46.445206] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.h\n'}
+[46.445321] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__struct.h\n'}
+[46.445422] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__description.c\n'}
+[46.445537] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.h\n'}
+[46.445632] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__functions.h\n'}
+[46.445732] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__functions.h\n'}
+[46.445847] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.c\n'}
+[46.445981] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__struct.h\n'}
+[46.446099] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__struct.h\n'}
+[46.446249] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__functions.c\n'}
+[46.446370] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.h\n'}
+[46.446512] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__struct.h\n'}
+[46.446627] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d_array.h\n'}
+[46.446730] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d.h\n'}
+[46.446830] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/arm_command.h\n'}
+[46.446933] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object.h\n'}
+[46.447045] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[46.447172] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object_array.h\n'}
+[46.447388] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/library_path.sh\n'}
+[46.447692] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/library_path.dsv\n'}
+[46.447852] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_c.so\n'}
+[46.447964] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_c.so" to ""\n'}
+[46.448073] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.448210] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.448319] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.448427] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_fastrtps_c.h\n'}
+[46.448535] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_fastrtps_c.h\n'}
+[46.448654] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[46.448749] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_fastrtps_c.h\n'}
+[46.448859] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_fastrtps_c.h\n'}
+[46.448954] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[46.449076] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[46.449182] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[46.449274] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.449396] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.449663] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.449803] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_introspection_c.h\n'}
+[46.449916] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.c\n'}
+[46.450025] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.c\n'}
+[46.450191] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.c\n'}
+[46.450321] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.c\n'}
+[46.450431] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.c\n'}
+[46.450600] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_introspection_c.h\n'}
+[46.450752] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_introspection_c.h\n'}
+[46.450926] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_introspection_c.h\n'}
+[46.451041] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_introspection_c.h\n'}
+[46.451467] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[46.451690] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_c.so\n'}
+[46.451815] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[46.451924] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_c.so\n'}
+[46.452083] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_c.so" to ""\n'}
+[46.452200] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.452340] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.452459] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.452562] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__builder.hpp\n'}
+[46.452664] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.hpp\n'}
+[46.452796] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.hpp\n'}
+[46.452886] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__struct.hpp\n'}
+[46.452978] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.hpp\n'}
+[46.453067] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.hpp\n'}
+[46.453252] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__traits.hpp\n'}
+[46.453359] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__struct.hpp\n'}
+[46.453461] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__builder.hpp\n'}
+[46.453564] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__builder.hpp\n'}
+[46.453673] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__traits.hpp\n'}
+[46.453776] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__traits.hpp\n'}
+[46.453877] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__traits.hpp\n'}
+[46.454030] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__builder.hpp\n'}
+[46.454185] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__struct.hpp\n'}
+[46.454280] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__struct.hpp\n'}
+[46.454380] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__traits.hpp\n'}
+[46.454481] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.hpp\n'}
+[46.454580] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__struct.hpp\n'}
+[46.454680] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__builder.hpp\n'}
+[46.454782] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object_array.hpp\n'}
+[46.454884] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d_array.hpp\n'}
+[46.454985] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d.hpp\n'}
+[46.455086] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object.hpp\n'}
+[46.455195] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/arm_command.hpp\n'}
+[46.455343] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[46.455446] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.455550] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.455652] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.455753] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[46.455859] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/dds_fastrtps\n'}
+[46.455960] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[46.456065] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[46.456264] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[46.456374] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[46.456481] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[46.456592] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[46.456701] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[46.456907] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs\n'}
+[46.457073] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg\n'}
+[46.457222] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail\n'}
+[46.457332] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[46.457439] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[46.457544] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.cpp\n'}
+[46.457655] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.cpp\n'}
+[46.457821] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.cpp\n'}
+[46.457923] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.cpp\n'}
+[46.458018] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[46.458128] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.cpp\n'}
+[46.458223] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[46.458314] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[46.458406] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[46.458500] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[46.458592] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_cpp.so\n'}
+[46.458681] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[46.458771] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/pythonpath.sh\n'}
+[46.458859] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/pythonpath.dsv\n'}
+[46.458946] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info\n'}
+[46.459037] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/top_level.txt\n'}
+[46.459136] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/PKG-INFO\n'}
+[46.459226] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/dependency_links.txt\n'}
+[46.459317] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/SOURCES.txt\n'}
+[46.459408] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs\n'}
+[46.459498] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[46.459589] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[46.459679] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[46.459769] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[46.459857] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg\n'}
+[46.459947] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_array.py\n'}
+[46.460050] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object.py\n'}
+[46.460151] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_s.c\n'}
+[46.460242] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_array_s.c\n'}
+[46.460329] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d.py\n'}
+[46.460423] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_array_s.c\n'}
+[46.460513] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_s.c\n'}
+[46.460599] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_array.py\n'}
+[46.460689] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_arm_command.py\n'}
+[46.460775] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_arm_command_s.c\n'}
+[46.460863] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/__init__.py\n'}
+[46.460952] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so\n'}
+[46.461039] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[46.461135] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/__init__.py\n'}
+[46.489683] (-) TimerEvent: {}
+[46.590348] (-) TimerEvent: {}
+[46.616437] (robot_msgs) StdoutLine: {'line': b"Listing '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs'...\n"}
+[46.616949] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/__init__.py'...\n"}
+[46.617091] (robot_msgs) StdoutLine: {'line': b"Listing '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg'...\n"}
+[46.617228] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/__init__.py'...\n"}
+[46.617338] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_arm_command.py'...\n"}
+[46.617448] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d.py'...\n"}
+[46.617567] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_array.py'...\n"}
+[46.617688] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object.py'...\n"}
+[46.617809] (robot_msgs) StdoutLine: {'line': b"Compiling '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_array.py'...\n"}
+[46.625443] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[46.625854] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[46.626040] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[46.626188] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[46.626293] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so\n'}
+[46.626522] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[46.626632] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_py.so\n'}
+[46.627039] (robot_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_py.so" to ""\n'}
+[46.627307] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/rust_packages/robot_msgs\n'}
+[46.627516] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust\n'}
+[46.627719] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/Cargo.toml\n'}
+[46.627844] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/build.rs\n'}
+[46.627990] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src\n'}
+[46.628111] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg\n'}
+[46.628232] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg/rmw.rs\n'}
+[46.628339] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg.rs\n'}
+[46.628444] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/lib.rs\n'}
+[46.628618] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.idl\n'}
+[46.628750] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.idl\n'}
+[46.628852] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.idl\n'}
+[46.628989] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.idl\n'}
+[46.629110] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.idl\n'}
+[46.629221] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.msg\n'}
+[46.629393] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.msg\n'}
+[46.629513] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.msg\n'}
+[46.629630] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.msg\n'}
+[46.629751] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.msg\n'}
+[46.629881] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/package_run_dependencies/robot_msgs\n'}
+[46.630004] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/parent_prefix_path/robot_msgs\n'}
+[46.630137] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.sh\n'}
+[46.630260] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.dsv\n'}
+[46.630382] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/path.sh\n'}
+[46.630507] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/path.dsv\n'}
+[46.630630] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.bash\n'}
+[46.630755] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.sh\n'}
+[46.631073] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.zsh\n'}
+[46.631329] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.dsv\n'}
+[46.631524] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/package.dsv\n'}
+[46.631740] (robot_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/packages/robot_msgs\n'}
+[46.631954] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport.cmake\n'}
+[46.632272] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[46.632546] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[46.632742] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[46.632970] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[46.633285] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[46.633484] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport.cmake\n'}
+[46.633618] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[46.633772] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cppExport.cmake\n'}
+[46.633938] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[46.634057] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[46.634189] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[46.634318] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[46.634447] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[46.634577] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[46.634700] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport.cmake\n'}
+[46.634831] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[46.635058] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[46.635222] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[46.635352] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[46.635583] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[46.635993] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[46.637162] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[46.638052] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[46.638282] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[46.638411] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig.cmake\n'}
+[46.638533] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig-version.cmake\n'}
+[46.638651] (robot_msgs) StdoutLine: {'line': b'-- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/package.xml\n'}
+[46.638767] (robot_msgs) CommandEnded: {'returncode': 0}
+[46.690560] (-) TimerEvent: {}
+[46.791389] (-) TimerEvent: {}
+[46.892090] (-) TimerEvent: {}
+[46.992912] (-) TimerEvent: {}
+[47.093689] (-) TimerEvent: {}
+[47.194404] (-) TimerEvent: {}
+[47.233713] (robot_msgs) JobEnded: {'identifier': 'robot_msgs', 'rc': 0}
+[47.235759] (-) EventReactorShutdown: {}

@@ -1,0 +1,8 @@
+source;share/target_mapper/hook/cmake_prefix_path.dsv
+source;share/target_mapper/hook/cmake_prefix_path.sh
+source;share/target_mapper/hook/ld_library_path_lib.dsv
+source;share/target_mapper/hook/ld_library_path_lib.sh
+source;share/target_mapper/local_setup.bash
+source;share/target_mapper/local_setup.dsv
+source;share/target_mapper/local_setup.sh
+source;share/target_mapper/local_setup.zsh

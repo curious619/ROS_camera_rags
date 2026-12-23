@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_msgs/msg/Detection2D.msg
+// generated code does not contain a copyright notice
+
+
+module robot_msgs {
+  module msg {
+    struct Detection2D {
+      int32 class_id;
+
+      float conf;
+
+      float xn;
+
+      float yn;
+
+      float depth_m;
+
+      float yaw_img;
+    };
+  };
+};

@@ -1,0 +1,250 @@
+[0.161s] Invoking command in '/home/sho/ROS2_camera_NWS/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/robot_msgs -- -j8 -l8
+[1.073s] [  1%] Built target robot_msgs__rosidl_generator_type_description
+[1.552s] [  2%] Built target robot_msgs__rs
+[1.552s] [  4%] Built target robot_msgs__cpp
+[1.733s] [  4%] Built target ament_cmake_python_copy_robot_msgs
+[1.923s] [ 26%] Built target robot_msgs__rosidl_generator_c
+[2.135s] running egg_info
+[2.151s] writing robot_msgs.egg-info/PKG-INFO
+[2.244s] writing dependency_links to robot_msgs.egg-info/dependency_links.txt
+[2.246s] writing top-level names to robot_msgs.egg-info/top_level.txt
+[2.323s] reading manifest file 'robot_msgs.egg-info/SOURCES.txt'
+[2.325s] writing manifest file 'robot_msgs.egg-info/SOURCES.txt'
+[2.352s] [ 36%] Built target robot_msgs__rosidl_typesupport_c
+[2.382s] [ 36%] Built target ament_cmake_python_build_robot_msgs_egg
+[2.397s] [ 45%] Built target robot_msgs__rosidl_typesupport_introspection_cpp
+[2.420s] [ 54%] Built target robot_msgs__rosidl_typesupport_introspection_c
+[2.421s] [ 70%] Built target robot_msgs__rosidl_typesupport_fastrtps_cpp
+[2.421s] [ 73%] Built target robot_msgs__rosidl_typesupport_fastrtps_c
+[2.487s] [ 82%] Built target robot_msgs__rosidl_typesupport_cpp
+[2.508s] [ 82%] Built target robot_msgs
+[3.090s] [ 84%] Built target robot_msgs__py
+[3.490s] [ 92%] Built target robot_msgs__rosidl_generator_py
+[3.687s] [ 94%] Built target robot_msgs_s__rosidl_typesupport_fastrtps_c
+[3.688s] [ 97%] Built target robot_msgs_s__rosidl_typesupport_introspection_c
+[3.690s] [100%] Built target robot_msgs_s__rosidl_typesupport_c
+[3.699s] Invoked command in '/home/sho/ROS2_camera_NWS/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/robot_msgs -- -j8 -l8
+[3.712s] Invoking command in '/home/sho/ROS2_camera_NWS/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/robot_msgs
+[3.718s] -- Install configuration: ""
+[3.718s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/rosidl_interfaces/robot_msgs
+[3.718s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.json
+[3.718s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.json
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.json
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.json
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.json
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__description.c
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__description.c
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__functions.c
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__functions.h
+[3.719s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__functions.c
+[3.720s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.h
+[3.720s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__description.c
+[3.720s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.c
+[3.726s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__functions.c
+[3.726s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.c
+[3.730s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.h
+[3.730s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__functions.h
+[3.730s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__description.c
+[3.731s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__functions.h
+[3.731s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.c
+[3.733s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.c
+[3.737s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__struct.h
+[3.737s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__functions.c
+[3.737s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.h
+[3.738s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__struct.h
+[3.738s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__description.c
+[3.738s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.h
+[3.738s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__functions.h
+[3.738s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__functions.h
+[3.738s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.c
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__struct.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__struct.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__functions.c
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__struct.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d_array.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/arm_command.h
+[3.739s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object.h
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object_array.h
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/library_path.sh
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/library_path.dsv
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_c.so
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_fastrtps_c.h
+[3.740s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_fastrtps_c.h
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_fastrtps_c.h
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_fastrtps_c.h
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_fastrtps_c.h
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_c.so
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.741s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_introspection_c.h
+[3.741s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.c
+[3.744s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.c
+[3.747s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.c
+[3.750s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.c
+[3.752s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.c
+[3.766s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_introspection_c.h
+[3.766s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_introspection_c.h
+[3.766s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_introspection_c.h
+[3.766s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_introspection_c.h
+[3.767s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.767s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_c.so
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_c.so
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__builder.hpp
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.hpp
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.hpp
+[3.809s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__struct.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__traits.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__struct.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__builder.hpp
+[3.810s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__builder.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__traits.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__traits.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__traits.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__builder.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__struct.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__struct.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__traits.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__struct.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__builder.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object_array.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d_array.hpp
+[3.811s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detection2_d.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/target_object.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/arm_command.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/dds_fastrtps
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_fastrtps_cpp.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_fastrtps_cpp.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_fastrtps_cpp.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[3.812s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__rosidl_typesupport_introspection_cpp.hpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__rosidl_typesupport_introspection_cpp.hpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d__type_support.cpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__type_support.cpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__type_support.cpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object_array__type_support.cpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/arm_command__rosidl_typesupport_introspection_cpp.hpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__type_support.cpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/detection2_d_array__rosidl_typesupport_introspection_cpp.hpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/target_object__rosidl_typesupport_introspection_cpp.hpp
+[3.813s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_cpp.so
+[3.869s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_cpp.so
+[3.869s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/pythonpath.sh
+[3.869s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/pythonpath.dsv
+[3.870s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info
+[3.870s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/top_level.txt
+[3.870s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/PKG-INFO
+[3.870s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/dependency_links.txt
+[3.870s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.1-py3.12.egg-info/SOURCES.txt
+[3.870s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs
+[3.870s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_c.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_array.py
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object.py
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_s.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_array_s.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d.py
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_array_s.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_target_object_s.c
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_detection2_d_array.py
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_arm_command.py
+[3.871s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_arm_command_s.c
+[3.872s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/__init__.py
+[3.872s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so
+[3.872s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.872s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/__init__.py
+[4.070s] Listing '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs'...
+[4.070s] Listing '/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg'...
+[4.086s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.089s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so
+[4.092s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so
+[4.113s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/lib/librobot_msgs__rosidl_generator_py.so
+[4.113s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/rust_packages/robot_msgs
+[4.113s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust
+[4.113s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/Cargo.toml
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/build.rs
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg/rmw.rs
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/msg.rs
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/rust/src/lib.rs
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.idl
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.idl
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.idl
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.idl
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.idl
+[4.114s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2D.msg
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/Detection2DArray.msg
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObject.msg
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/TargetObjectArray.msg
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/msg/ArmCommand.msg
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/package_run_dependencies/robot_msgs
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/parent_prefix_path/robot_msgs
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.sh
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.dsv
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/path.sh
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/environment/path.dsv
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.bash
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.sh
+[4.115s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.zsh
+[4.116s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/local_setup.dsv
+[4.116s] -- Installing: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/package.dsv
+[4.122s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/ament_index/resource_index/packages/robot_msgs
+[4.122s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport.cmake
+[4.122s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.123s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.123s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.124s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.124s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.124s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport.cmake
+[4.124s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cppExport.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport.cmake
+[4.125s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig-version.cmake
+[4.126s] -- Up-to-date: /home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/package.xml
+[4.130s] Invoked command in '/home/sho/ROS2_camera_NWS/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /opt/st/stm32cubeclt/CMake/bin/cmake --install /home/sho/ROS2_camera_NWS/build/robot_msgs

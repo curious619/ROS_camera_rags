@@ -1,0 +1,86 @@
+[0.065s] Invoking command in '/home/sho/ROS2_camera_NWS/build/target_mapper': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/target_mapper -- -j8 -l8
+[0.246s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.149s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.690s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.868s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.020s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.203s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.714s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.749s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.218s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.279s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.334s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.766s] -- Found rclcpp_components: 28.1.21 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[3.937s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[4.024s] -- Found std_srvs: 5.3.8 (/opt/ros/jazzy/share/std_srvs/cmake)
+[4.135s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.215s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[4.544s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[4.586s] -- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[5.078s] -- Found robot_msgs: 0.0.1 (/home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake)
+[5.426s] -- Configuring done (5.3s)
+[5.526s] -- Generating done (0.1s)
+[5.538s] -- Build files have been written to: /home/sho/ROS2_camera_NWS/build/target_mapper
+[5.571s] [ 50%] [32mBuilding CXX object CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o[0m
+[5.571s] [ 50%] [32mBuilding CXX object CMakeFiles/mapper_node.dir/rclcpp_components/node_main_mapper_node.cpp.o[0m
+[8.301s] [ 75%] [32m[1mLinking CXX executable mapper_node[0m
+[8.567s] [ 75%] Built target mapper_node
+[9.050s] In file included from [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/src/mapper_component.cpp:22[m[K:
+[9.050s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::match_radius_m[m[K’ required before the end of its enclosing class
+[9.050s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.050s]       |                                                          [01;31m[K^[m[K
+[9.050s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:36:26:[m[K [01;36m[Knote: [m[Kdefined here
+[9.051s]    36 |     double match_radius_m[01;36m[K{0.30};[m[K
+[9.051s]       |                          [01;36m[K^~~~~~~[m[K
+[9.051s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::min_hits[m[K’ required before the end of its enclosing class
+[9.051s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.051s]       |                                                          [01;31m[K^[m[K
+[9.051s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:37:22:[m[K [01;36m[Knote: [m[Kdefined here
+[9.051s]    37 |     uint32_t min_hits[01;36m[K{2};[m[K
+[9.051s]       |                      [01;36m[K^~~~[m[K
+[9.051s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::forget_s[m[K’ required before the end of its enclosing class
+[9.051s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.051s]       |                                                          [01;31m[K^[m[K
+[9.052s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:38:20:[m[K [01;36m[Knote: [m[Kdefined here
+[9.052s]    38 |     double forget_s[01;36m[K{30.0};[m[K
+[9.052s]       |                    [01;36m[K^~~~~~~[m[K
+[9.052s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_xy0[m[K’ required before the end of its enclosing class
+[9.052s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.052s]       |                                                          [01;31m[K^[m[K
+[9.052s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:39:21:[m[K [01;36m[Knote: [m[Kdefined here
+[9.052s]    39 |     double sigma_xy0[01;36m[K{0.02};[m[K
+[9.052s]       |                     [01;36m[K^~~~~~~[m[K
+[9.052s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_xy_per_m[m[K’ required before the end of its enclosing class
+[9.052s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.053s]       |                                                          [01;31m[K^[m[K
+[9.053s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:40:26:[m[K [01;36m[Knote: [m[Kdefined here
+[9.053s]    40 |     double sigma_xy_per_m[01;36m[K{0.04};[m[K
+[9.053s]       |                          [01;36m[K^~~~~~~[m[K
+[9.053s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_z0[m[K’ required before the end of its enclosing class
+[9.053s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.053s]       |                                                          [01;31m[K^[m[K
+[9.053s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:41:20:[m[K [01;36m[Knote: [m[Kdefined here
+[9.053s]    41 |     double sigma_z0[01;36m[K{0.02};[m[K
+[9.053s]       |                    [01;36m[K^~~~~~~[m[K
+[9.054s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::sigma_z_per_m[m[K’ required before the end of its enclosing class
+[9.054s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.054s]       |                                                          [01;31m[K^[m[K
+[9.054s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:42:25:[m[K [01;36m[Knote: [m[Kdefined here
+[9.054s]    42 |     double sigma_z_per_m[01;36m[K{0.05};[m[K
+[9.054s]       |                         [01;36m[K^~~~~~~[m[K
+[9.054s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::min_var[m[K’ required before the end of its enclosing class
+[9.054s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.054s]       |                                                          [01;31m[K^[m[K
+[9.054s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:43:19:[m[K [01;36m[Knote: [m[Kdefined here
+[9.054s]    43 |     double min_var[01;36m[K{1e-4};[m[K
+[9.054s]       |                   [01;36m[K^~~~~~~[m[K
+[9.055s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:47:58:[m[K [01;31m[Kerror: [m[Kdefault member initializer for ‘[01m[Ktarget_mapper::StaticTargetMap::Options::max_entries[m[K’ required before the end of its enclosing class
+[9.055s]    47 |   explicit StaticTargetMap(const Options & opt = Options([01;31m[K)[m[K)
+[9.055s]       |                                                          [01;31m[K^[m[K
+[9.055s] [01m[K/home/sho/ROS2_camera_NWS/src/target_mapper/include/target_mapper/static_map.hpp:44:23:[m[K [01;36m[Knote: [m[Kdefined here
+[9.055s]    44 |     size_t max_entries[01;36m[K{100};[m[K
+[9.055s]       |                       [01;36m[K^~~~~~[m[K
+[12.693s] gmake[2]: *** [CMakeFiles/target_mapper_component.dir/build.make:76: CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o] エラー 1
+[12.694s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/target_mapper_component.dir/all] エラー 2
+[12.694s] gmake: *** [Makefile:146: all] エラー 2
+[12.696s] Invoked command in '/home/sho/ROS2_camera_NWS/build/target_mapper' returned '2': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/rag_perception:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib:/home/sho/ROS2_camera_NWS/install/rag_perception/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/target_mapper -- -j8 -l8

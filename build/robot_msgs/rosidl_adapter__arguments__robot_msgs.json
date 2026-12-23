@@ -1,0 +1,10 @@
+{
+  "package_name": "robot_msgs",
+  "non_idl_tuples": [
+    "/home/sho/ROS2_camera_NWS/src/robot_msgs:msg/Detection2D.msg",
+    "/home/sho/ROS2_camera_NWS/src/robot_msgs:msg/Detection2DArray.msg",
+    "/home/sho/ROS2_camera_NWS/src/robot_msgs:msg/TargetObject.msg",
+    "/home/sho/ROS2_camera_NWS/src/robot_msgs:msg/TargetObjectArray.msg",
+    "/home/sho/ROS2_camera_NWS/src/robot_msgs:msg/ArmCommand.msg"
+  ]
+}

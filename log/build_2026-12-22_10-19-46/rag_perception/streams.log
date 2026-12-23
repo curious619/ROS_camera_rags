@@ -1,0 +1,53 @@
+[0.024s] Invoking command in '/home/sho/ROS2_camera_NWS/build/rag_perception': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /opt/st/stm32cubeclt/CMake/bin/cmake /home/sho/ROS2_camera_NWS/src/rag_perception -DCMAKE_INSTALL_PREFIX=/home/sho/ROS2_camera_NWS/install/rag_perception
+[0.223s] -- The C compiler identification is GNU 13.3.0
+[0.392s] -- The CXX compiler identification is GNU 13.3.0
+[0.434s] -- Detecting C compiler ABI info
+[0.547s] -- Detecting C compiler ABI info - done
+[0.563s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.565s] -- Detecting C compile features
+[0.567s] -- Detecting C compile features - done
+[0.586s] -- Detecting CXX compiler ABI info
+[0.710s] -- Detecting CXX compiler ABI info - done
+[0.727s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.727s] -- Detecting CXX compile features
+[0.728s] -- Detecting CXX compile features - done
+[0.731s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.978s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.197s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.284s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.303s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.325s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.348s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.709s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.736s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.125s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.204s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.250s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.641s] -- Found rclcpp_components: 28.1.21 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.803s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.849s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.971s] -- Found realsense2_camera_msgs: 4.58.1 (/opt/ros/jazzy/share/realsense2_camera_msgs/cmake)
+[3.282s] -- Found robot_msgs: 0.0.1 (/home/sho/ROS2_camera_NWS/install/robot_msgs/share/robot_msgs/cmake)
+[3.355s] -- Found OpenCV: /usr (found version "4.6.0") 
+[3.370s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.519s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.521s] -- Found Threads: TRUE  
+[3.691s] -- Configuring done (3.7s)
+[3.740s] -- Generating done (0.0s)
+[3.750s] -- Build files have been written to: /home/sho/ROS2_camera_NWS/build/rag_perception
+[3.774s] Invoked command in '/home/sho/ROS2_camera_NWS/build/rag_perception' returned '0': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /opt/st/stm32cubeclt/CMake/bin/cmake /home/sho/ROS2_camera_NWS/src/rag_perception -DCMAKE_INSTALL_PREFIX=/home/sho/ROS2_camera_NWS/install/rag_perception
+[3.775s] Invoking command in '/home/sho/ROS2_camera_NWS/build/rag_perception': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/rag_perception -- -j8 -l8
+[3.810s] [ 50%] [32mBuilding CXX object CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o[0m
+[3.810s] [ 50%] [32mBuilding CXX object CMakeFiles/yolo_node.dir/rclcpp_components/node_main_yolo_node.cpp.o[0m
+[10.157s] In file included from [01m[K/home/sho/ROS2_camera_NWS/src/rag_perception/src/yolo_component.cpp:22[m[K:
+[10.158s] [01m[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:[m[K In function ‘[01m[Krag_perception::ExtractResult rag_perception::[01;32m[Kextract_from_mask_roi[m[K(const cv::Mat&, const cv::Mat&, const cv::Rect&, float, float, float, int)[m[K’:
+[10.158s] [01m[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:61:52:[m[K [01;31m[Kerror: [m[Kunable to deduce ‘[01m[Kstd::initializer_list<auto>&&[m[K’ from ‘[01m[K{(& eroded), (& roi_mask)}[m[K’
+[10.158s]    61 |   for (const cv::Mat * region : {&eroded, &roi_mask[01;31m[K}[m[K) {
+[10.158s]       |                                                    [01;31m[K^[m[K
+[10.158s] [01m[K/home/sho/ROS2_camera_NWS/src/rag_perception/include/rag_perception/depth_utils.hpp:61:52:[m[K [01;36m[Knote: [m[K  deduced conflicting types for parameter ‘[01m[Kauto[m[K’ (‘[01m[Kcv::Mat*[m[K’ and ‘[01m[Kconst cv::Mat*[m[K’)
+[10.458s] [ 75%] [32m[1mLinking CXX executable yolo_node[0m
+[11.272s] [ 75%] Built target yolo_node
+[14.374s] gmake[2]: *** [CMakeFiles/rag_perception_component.dir/build.make:76: CMakeFiles/rag_perception_component.dir/src/yolo_component.cpp.o] エラー 1
+[14.374s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rag_perception_component.dir/all] エラー 2
+[14.374s] gmake: *** [Makefile:146: all] エラー 2
+[14.376s] Invoked command in '/home/sho/ROS2_camera_NWS/build/rag_perception' returned '2': CMAKE_PREFIX_PATH=/home/sho/ROS2_camera_NWS/install/robot_msgs:/home/sho/ROS2_camera_NWS/install/target_mapper:/home/sho/ROS2_camera_NWS/install/robot_bringup:/home/sho/ROS2_camera_NWS/install/mcu_bridge:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/sho/ROS2_camera_NWS/install/ball_perception:/home/sho/ROS2_camera_NWS/install/arm_planner:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sho/ROS2_camera_NWS/install/robot_msgs/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages:/home/sho/ROS2_camera_NWS/install/arm_planner/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /opt/st/stm32cubeclt/CMake/bin/cmake --build /home/sho/ROS2_camera_NWS/build/rag_perception -- -j8 -l8

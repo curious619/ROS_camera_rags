@@ -1,0 +1,5 @@
+/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Detection2D.idl
+/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Detection2DArray.idl
+/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/TargetObject.idl
+/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/TargetObjectArray.idl
+/home/sho/ROS2_camera_NWS/build/robot_msgs/rosidl_adapter/robot_msgs:msg/ArmCommand.idl

@@ -1,0 +1,31 @@
+[ 50%] Built target mapper_node
+[ 75%] [32mBuilding CXX object CMakeFiles/target_mapper_component.dir/src/mapper_component.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libtarget_mapper_component.so[0m
+[100%] Built target target_mapper_component
+-- Install configuration: ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/lib/target_mapper/mapper_node
+-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/target_mapper/lib/target_mapper/mapper_node" to ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/lib/libtarget_mapper_component.so
+-- Set non-toolchain portion of runtime path of "/home/sho/ROS2_camera_NWS/install/target_mapper/lib/libtarget_mapper_component.so" to ""
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper/ray_plane.hpp
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/include/target_mapper/static_map.hpp
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/config
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/config/mapper.yaml
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/package_run_dependencies/target_mapper
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/parent_prefix_path/target_mapper
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/ament_prefix_path.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/path.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/environment/path.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.bash
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.sh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.zsh
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/local_setup.dsv
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/package.dsv
+-- Up-to-date: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/packages/target_mapper
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/ament_index/resource_index/rclcpp_components/target_mapper
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/cmake/target_mapperConfig.cmake
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/cmake/target_mapperConfig-version.cmake
+-- Installing: /home/sho/ROS2_camera_NWS/install/target_mapper/share/target_mapper/package.xml

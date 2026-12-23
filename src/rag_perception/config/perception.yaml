@@ -1,0 +1,23 @@
+yolo_perception:
+  ros__parameters:
+    model_path: "yolov8n-seg_openvino_model"
+    target_class_ids: [-1]
+    imgsz: 640
+    conf: 0.30
+    iou: 0.45
+    device: "CPU"
+    use_infra: true
+    depth_scale: 0.001
+    min_depth_m: 0.10
+    max_depth_m: 5.0
+    near_band_m: 0.08
+    min_depth_px: 10
+    sync_slop_ms: 5.0
+    infra_topic: "/camera/camera/infra1/image_rect_raw"
+    depth_topic: "/camera/camera/depth/image_rect_raw"
+    rgbd_topic: "/camera/camera/rgbd"
+    camera_info_topic: "/camera/camera/infra1/camera_info"
+    detection_topic: "/perception/detections"
+    enable_topic: "/perception/enable"
+    auto_start: true
+    debug_image: true

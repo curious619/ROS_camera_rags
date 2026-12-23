@@ -1,0 +1,32 @@
+running egg_info
+writing ../../build/ball_perception/ball_perception.egg-info/PKG-INFO
+writing dependency_links to ../../build/ball_perception/ball_perception.egg-info/dependency_links.txt
+writing entry points to ../../build/ball_perception/ball_perception.egg-info/entry_points.txt
+writing requirements to ../../build/ball_perception/ball_perception.egg-info/requires.txt
+writing top-level names to ../../build/ball_perception/ball_perception.egg-info/top_level.txt
+reading manifest file '../../build/ball_perception/ball_perception.egg-info/SOURCES.txt'
+writing manifest file '../../build/ball_perception/ball_perception.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception
+copying rag_perception/depth_utils.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception
+copying rag_perception/yolo_node.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception
+copying rag_perception/__init__.py -> /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception
+running install
+running install_lib
+creating /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception
+copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception/depth_utils.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception
+copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception/yolo_node.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception
+copying /home/sho/ROS2_camera_NWS/build/ball_perception/build/lib/rag_perception/__init__.py -> /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception
+byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception/depth_utils.py to depth_utils.cpython-312.pyc
+byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception/yolo_node.py to yolo_node.cpython-312.pyc
+byte-compiling /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/rag_perception/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying package.xml -> /home/sho/ROS2_camera_NWS/install/ball_perception/share/ball_perception
+creating /home/sho/ROS2_camera_NWS/install/ball_perception/share/ball_perception/config
+copying config/perception.yaml -> /home/sho/ROS2_camera_NWS/install/ball_perception/share/ball_perception/config
+running install_egg_info
+Copying ../../build/ball_perception/ball_perception.egg-info to /home/sho/ROS2_camera_NWS/install/ball_perception/lib/python3.12/site-packages/ball_perception-0.0.1-py3.12.egg-info
+running install_scripts
+Installing yolo_node script to /home/sho/ROS2_camera_NWS/install/ball_perception/lib/ball_perception
+writing list of installed files to '/home/sho/ROS2_camera_NWS/build/ball_perception/install.log'
