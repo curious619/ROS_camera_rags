@@ -13,5 +13,4 @@ def generate_launch_description():
         ),
         launch_arguments={"static_odom": "false"}.items(),
     )
-    # 後で arm_planner / mcu_bridge (SocketCAN) をここに追加
     return LaunchDescription([vision])

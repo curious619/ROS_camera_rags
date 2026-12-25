@@ -9,6 +9,9 @@
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/metadata.yaml
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.bin
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/yolov8n-seg_openvino_model/yolov8n-seg.xml
+/home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/rag_openvino_model/best.xml
+/home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/rag_openvino_model/metadata.yaml
+/home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/models/rag_openvino_model/best.bin
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/package_run_dependencies/rag_perception
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/ament_index/resource_index/parent_prefix_path/rag_perception
 /home/sho/ROS2_camera_NWS/install/rag_perception/share/rag_perception/environment/ament_prefix_path.sh

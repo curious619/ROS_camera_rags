@@ -116,4 +116,4 @@ inline ExtractResult extract_from_box(
   res.depth_m = near_cluster_median(vals, near_band, min_px);
   return res;
 }
-}  // namespace rag_perception
+}  

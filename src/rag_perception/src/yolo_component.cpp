@@ -377,6 +377,6 @@ private:
   bool alive_{true};
   std::thread worker_;
 };
-}  // namespace rag_perception
+} 
 
 RCLCPP_COMPONENTS_REGISTER_NODE(rag_perception::YoloComponent)

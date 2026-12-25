@@ -1,9 +1,9 @@
 yolo_perception:
   ros__parameters:
-    model_path: "yolov8n-seg_openvino_model"
-    target_class_ids: [-1]
+    model_path: "rag_openvino_model"
+    target_class_ids: [0]
     imgsz: 640
-    conf: 0.30
+    conf: 0.45
     iou: 0.45
     device: "CPU"
     use_infra: true
